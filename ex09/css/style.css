@@ -13,7 +13,6 @@ body {
     padding: 35px 15px;
 }
 
-/* Khung thẻ CV */
 article.the-cv {
     width: 860px;
     max-width: 100%;
@@ -26,7 +25,6 @@ article.the-cv {
     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
 }
 
-/* Cột thông tin trái */
 aside.cot-trai {
     background: linear-gradient(180deg, #1565C0, #0d3f7a);
     color: #FFFFFF;
@@ -36,7 +34,6 @@ aside.cot-trai {
     align-items: center;
 }
 
-/* Avatar chữ tròn */
 .avatar {
     width: 110px;
     height: 110px;
@@ -67,7 +64,6 @@ aside.cot-trai {
     color: #DCE8F8;
 }
 
-/* Căn trái danh sách liên hệ */
 .danh-sach-lien-he {
     list-style: none;
     width: 100%;
@@ -82,7 +78,6 @@ aside.cot-trai {
     gap: 8px;
 }
 
-/* Cột phải */
 .cot-phai {
     background-color: #FFFFFF;
     padding: 32px 36px;
@@ -96,7 +91,6 @@ aside.cot-trai {
     margin-bottom: 0;
 }
 
-/* Tiêu đề mục cột phải */
 .cot-phai h3 {
     color: #1565C0;
     font-size: 16px;
@@ -106,7 +100,6 @@ aside.cot-trai {
     margin-bottom: 12px;
 }
 
-/* 5 thẻ chip kỹ năng bo tròn */
 .danh-sach-ky-nang {
     display: flex;
     flex-wrap: wrap;
@@ -122,7 +115,6 @@ aside.cot-trai {
     border-radius: 20px;
 }
 
-/* Liên kết */
 .lien-ket-ngoai a {
     color: #1565C0;
     text-decoration: underline;
