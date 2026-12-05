@@ -17,7 +17,6 @@ body {
     padding: 20px 10px;
 }
 
-/* Khung bao toàn trang */
 .container {
     width: 960px;
     max-width: 100%;
@@ -27,7 +26,6 @@ body {
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
 }
 
-/* Header phía trên */
 .page-header {
     padding: 18px 22px;
     border-bottom: 2px solid #1668C1;
@@ -40,13 +38,11 @@ body {
     font-weight: 700;
 }
 
-/* Bố cục 2 cột: Menu trái + Nội dung phải */
 .layout-body {
     display: flex;
     align-items: stretch;
 }
 
-/* 1. Menu dọc bên trái (<nav>) */
 .sidebar {
     width: 210px;
     flex-shrink: 0;
@@ -85,7 +81,6 @@ body {
     text-decoration: underline;
 }
 
-/* 2. Vùng nội dung chính (<main>) */
 .main-content {
     flex: 1;
     padding: 18px 22px 28px 22px;
@@ -95,12 +90,10 @@ body {
     margin-bottom: 24px;
 }
 
-/* Ẩn mục Du lịch nếu chưa có bài viết (bỏ dòng display: none nếu muốn hiện thanh tiêu đề Du lịch) */
 .category-section.hidden-empty {
     display: none;
 }
 
-/* Thanh tiêu đề chuyên mục nền xanh #1668C1 */
 .category-bar {
     background-color: #1668C1;
     color: #FFFFFF;
@@ -111,7 +104,6 @@ body {
     margin-bottom: 14px;
 }
 
-/* Từng bài viết trong chuyên mục */
 .post-item {
     display: flex;
     justify-content: space-between;
@@ -150,7 +142,6 @@ body {
     text-align: justify;
 }
 
-/* Ảnh minh họa rộng 140px bên phải */
 .post-thumb {
     width: 140px;
     height: 100px;
@@ -160,7 +151,6 @@ body {
     display: block;
 }
 
-/* Liên kết Về đầu trang ở cuối chuyên mục */
 .back-to-top {
     text-align: right;
     margin-top: 6px;
