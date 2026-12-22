@@ -1,0 +1,9 @@
+{
+  "name": "cse122-2551271183",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bài tập thực hành môn CSE122 - Phát triển ứng dụng Web cơ bản (Ngô Phan Tuệ Minh - 2551271183)",
+  "scripts": {
+    "start": "python -m http.server 8000"
+  }
+}

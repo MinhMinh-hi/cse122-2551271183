@@ -1,1 +1,25 @@
-# cse122-2551271183
+# CSE122 — Phát triển ứng dụng Web cơ bản
+
+## Tác giả & Liên hệ
+- **Họ tên:** Ngô Phan Tuệ Minh
+- **Mã sinh viên:** 2551271183
+- **GitHub:** https://github.com/MinhMinh-hi/cse122-2551271183
+- **Email:** minhhtuengophan18112007@gmail.com
+
+## Mô tả
+Kho lưu trữ các bài tập thực hành môn **CSE122 — Phát triển ứng dụng Web cơ bản** sử dụng HTML5 Semantic, CSS3 (Flexbox, Grid, Responsive, Dark Mode), JavaScript (DOM, sự kiện, validation) và Bootstrap 5.
+
+## Cài đặt & Chạy
+```bash
+git clone https://github.com/MinhMinh-hi/cse122-2551271183.git
+cd cse122-2551271183
+python -m http.server 8000
+```
+Sau đó mở trình duyệt tại `http://localhost:8000/exXX/` (ví dụ: `http://localhost:8000/ex12/`).
+
+## Cách sử dụng
+Mỗi bài tập nằm trong thư mục `exXX/` với cấu trúc chuẩn (`index.html`, `css/style.css`, `js/script.js` nếu có JS, `images/` nếu có ảnh gốc). Ảnh chụp demo hoàn thiện được lưu tập trung tại `docs/demos/exXX.png`.
+
+| Bài | Chủ đề | Demo |
+| --- | --- | --- |
+| `ex01`–`ex11`, `ex18`–`ex19` | HTML5 & CSS3 cơ bản | — |
