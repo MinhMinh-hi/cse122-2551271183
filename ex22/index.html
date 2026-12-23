@@ -10,8 +10,26 @@
 <body class="toi">
   <header class="site-header thanh-dau">
     <h1 class="site-title">Chế độ Tối / Sáng</h1>
+    <button type="button" class="cong-gat" id="cong-gat" role="switch" aria-checked="true" aria-label="Bật tắt chế độ tối">
+      <span class="cham-tron"></span>
+    </button>
   </header>
-  <main class="main-content"></main>
+  <main class="main-content">
+    <section class="theme-section" aria-label="Giới thiệu tính năng chuyển chế độ">
+      <article class="theme-card">
+        <h2 class="theme-card-title">Biến CSS (CSS Variables)</h2>
+        <p class="theme-card-text">Toàn bộ màu sắc được khai báo trong <code>:root</code> và ghi đè bằng class <code>.toi</code>.</p>
+      </article>
+      <article class="theme-card">
+        <h2 class="theme-card-title">Chuyển đổi bằng JavaScript</h2>
+        <p class="theme-card-text">Nút gạt thêm/bỏ class <code>.toi</code> trên <code>&lt;body&gt;</code> — mọi thành phần tự đổi màu.</p>
+      </article>
+      <article class="theme-card">
+        <h2 class="theme-card-title">Chuyển màu mượt</h2>
+        <p class="theme-card-text">Dùng <code>transition</code> để màu nền và chữ chuyển dần, không bị giật.</p>
+      </article>
+    </section>
+  </main>
   <footer class="site-footer"></footer>
 </body>
 </html>
