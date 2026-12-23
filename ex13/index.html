@@ -16,7 +16,22 @@
     <h1 class="site-title">Đồng hồ số điện tử thời gian thực</h1>
     <p class="site-subtitle">Hiển thị giờ phút giây theo định dạng hh:mm:ss bằng chữ số LED 7 thanh và lời chào theo giờ hệ thống.</p>
   </header>
-  <main class="main-content"></main>
+  <main class="main-content">
+    <section class="clock-section" id="dong-ho" aria-labelledby="clock-heading">
+      <h2 class="section-title" id="clock-heading">Đồng hồ LED 7 thanh</h2>
+      <div class="clock-frame" role="timer" aria-label="Đồng hồ số thời gian thực">
+        <img class="clock-digit" id="hour-tens" src="images/00.gif" alt="Chữ số hàng chục giờ" width="60" height="100">
+        <img class="clock-digit" id="hour-ones" src="images/00.gif" alt="Chữ số hàng đơn vị giờ" width="60" height="100">
+        <img class="clock-colon" src="images/haicham.gif" alt="Dấu hai chấm ngăn cách giờ và phút" width="24" height="100">
+        <img class="clock-digit" id="minute-tens" src="images/00.gif" alt="Chữ số hàng chục phút" width="60" height="100">
+        <img class="clock-digit" id="minute-ones" src="images/00.gif" alt="Chữ số hàng đơn vị phút" width="60" height="100">
+        <img class="clock-colon" src="images/haicham.gif" alt="Dấu hai chấm ngăn cách phút và giây" width="24" height="100">
+        <img class="clock-digit" id="second-tens" src="images/00.gif" alt="Chữ số hàng chục giây" width="60" height="100">
+        <img class="clock-digit" id="second-ones" src="images/00.gif" alt="Chữ số hàng đơn vị giây" width="60" height="100">
+      </div>
+      <p class="clock-greeting" id="loi-chao">Chào buổi sáng</p>
+    </section>
+  </main>
   <footer class="site-footer"></footer>
 </body>
 </html>
