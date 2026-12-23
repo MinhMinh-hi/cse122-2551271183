@@ -5,8 +5,35 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Trang du lịch với thanh điều hướng Navbar và bố cục lưới Grid responsive.">
   <title>Bài 25: Trang du lịch với Navbar &amp; Grid</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css">
   <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
+<body class="bg-1">
+  <header>
+    <nav class="navbar lg:navbar-expand bg-primary" data-bs-theme="dark" aria-label="Điều hướng chính">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#">CSE.TLU Travel</a>
+        <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Mở menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <dialog class="drawer drawer-end" id="menu" aria-label="Menu điều hướng">
+          <div class="drawer-header">
+            <span class="drawer-title">Menu</span>
+            <button class="btn-close" type="button" data-bs-dismiss="drawer" aria-label="Đóng menu"></button>
+          </div>
+          <div class="drawer-body">
+            <ul class="nav navbar-nav ms-auto">
+              <li class="nav-item"><a class="nav-link active" aria-current="page" href="#">Trang chủ</a></li>
+              <li class="nav-item"><a class="nav-link" href="#diem-den">Điểm đến</a></li>
+              <li class="nav-item"><a class="nav-link" href="#lien-he">Liên hệ</a></li>
+            </ul>
+          </div>
+        </dialog>
+      </div>
+    </nav>
+  </header>
+  <main class="main-content"></main>
+  <footer class="site-footer"></footer>
+  <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
