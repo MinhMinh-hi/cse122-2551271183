@@ -36,6 +36,72 @@
       <p class="effect-status" id="trang-thai-hieu-ung" aria-live="polite">Hiệu ứng đang áp dụng: Gray</p>
     </section>
   </main>
-  <footer class="site-footer"></footer>
+  <footer class="site-footer">
+    <p>Bài 20 – CSE122: Phòng thí nghiệm hiệu ứng ảnh với CSS3 &amp; SVG Filter.</p>
+  </footer>
+  <svg class="svg-filter" aria-hidden="true" width="0" height="0" focusable="false">
+    <filter id="song" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="turbulence" baseFrequency="0.012 0.04" numOctaves="1" seed="3" result="turbulence"></feTurbulence>
+      <feDisplacementMap in="SourceGraphic" in2="turbulence" scale="24" xChannelSelector="R" yChannelSelector="G"></feDisplacementMap>
+    </filter>
+  </svg>
+  <script>
+    (function () {
+      'use strict';
+
+      var IMG = document.getElementById('anh-mau');
+      var BUTTONS = Array.prototype.slice.call(document.querySelectorAll('.nut-hieu-ung'));
+      var STATUS = document.getElementById('trang-thai-hieu-ung');
+
+      var EFFECTS = {
+        gray: { label: 'Gray', cssClass: 'hieu-ung-gray' },
+        xray: { label: 'Xray', cssClass: 'hieu-ung-xray' },
+        invert: { label: 'Invert', cssClass: 'hieu-ung-invert' },
+        'flip-h': { label: 'Flip H', cssClass: 'hieu-ung-flip-h' },
+        'flip-v': { label: 'FlipV', cssClass: 'hieu-ung-flip-v' },
+        glow: { label: 'Glow', cssClass: 'hieu-ung-glow' },
+        shadow: { label: 'Shadow', cssClass: 'hieu-ung-shadow' },
+        'bold-shadow': { label: 'Bold Shadow', cssClass: 'hieu-ung-bold-shadow' },
+        'drop-shadow': { label: 'DropShadow', cssClass: 'hieu-ung-drop-shadow' },
+        blur: { label: 'Blur', cssClass: 'hieu-ung-blur' },
+        wave: { label: 'Wave', cssClass: 'hieu-ung-wave' },
+        mask: { label: 'Mask', cssClass: 'hieu-ung-mask' },
+        alpha: { label: 'Alpha', cssClass: 'hieu-ung-alpha' }
+      };
+
+      var ALL_CLASSES = Object.keys(EFFECTS).map(function (key) {
+        return EFFECTS[key].cssClass;
+      });
+
+      function applyEffect(effectKey, activeButton) {
+        var effect = EFFECTS[effectKey];
+
+        if (!effect) {
+          return;
+        }
+
+        ALL_CLASSES.forEach(function (className) {
+          IMG.classList.remove(className);
+        });
+        IMG.classList.add(effect.cssClass);
+
+        BUTTONS.forEach(function (button) {
+          var isActive = button === activeButton;
+          button.classList.toggle('is-active', isActive);
+          button.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+        });
+
+        STATUS.textContent = 'Hiệu ứng đang áp dụng: ' + effect.label;
+      }
+
+      BUTTONS.forEach(function (button) {
+        button.addEventListener('click', function () {
+          applyEffect(button.getAttribute('data-effect'), button);
+        });
+      });
+
+      applyEffect('gray', BUTTONS[0]);
+    })();
+  </script>
 </body>
 </html>
