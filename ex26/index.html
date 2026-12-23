@@ -40,7 +40,37 @@
                 <option value="64HTTT1">64HTTT1</option>
               </select>
             </div>
+            <fieldset class="col-12 form-group border-0 p-0 m-0">
+              <legend class="form-label fw-semibold">Kỹ năng yêu thích</legend>
+              <div class="d-flex flex-wrap gap-7">
+                <div class="form-field">
+                  <input class="radio" type="radio" name="kn" id="kn-html-css" value="HTML5 / CSS3" checked>
+                  <label for="kn-html-css">HTML5 / CSS3</label>
+                </div>
+                <div class="form-field">
+                  <input class="radio" type="radio" name="kn" id="kn-js" value="JavaScript">
+                  <label for="kn-js">JavaScript</label>
+                </div>
+                <div class="form-field">
+                  <input class="radio" type="radio" name="kn" id="kn-bs" value="Bootstrap 6">
+                  <label for="kn-bs">Bootstrap 6</label>
+                </div>
+              </div>
+            </fieldset>
+            <div class="col-12">
+              <label class="form-label fw-semibold" for="mucTieu">Mục tiêu tham gia</label>
+              <textarea class="form-control" id="mucTieu" name="mucTieu" rows="3" placeholder="Giới thiệu ngắn gọn về bản thân..."></textarea>
+            </div>
+            <div class="col-12 form-field">
+              <input class="check" type="checkbox" id="camKet" name="camKet" checked required>
+              <label for="camKet">Tôi cam kết tham gia đầy đủ các buổi sinh hoạt CLB</label>
+            </div>
+            <div class="col-12 text-end">
+              <button class="btn-solid theme-secondary me-3" type="reset">Nhập lại</button>
+              <button class="btn-solid theme-success" type="submit">Đăng ký ngay</button>
+            </div>
           </form>
+          <div id="ketQua" class="alert theme-success mt-5 mb-0 d-none" role="alert"></div>
         </div>
       </section>
     </div>
