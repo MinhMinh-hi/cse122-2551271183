@@ -12,7 +12,15 @@
     <h1 class="site-title">Đăng ký tài khoản</h1>
     <p class="site-subtitle">Kiểm tra dữ liệu biểu mẫu ngay khi bấm Đăng ký và khi bạn gõ sửa từng ô.</p>
   </header>
-  <main class="main-content"></main>
+  <main class="main-content">
+    <form class="the-dk" id="form-dk" novalidate>
+      <div class="truong">
+        <label for="ho-ten">Họ và tên</label>
+        <input type="text" id="ho-ten" name="hoTen" placeholder="Nguyễn Văn An" autocomplete="name" aria-describedby="tb-ho-ten">
+        <div class="tb" id="tb-ho-ten" aria-live="polite"></div>
+      </div>
+    </form>
+  </main>
   <footer class="site-footer"></footer>
 </body>
 </html>
