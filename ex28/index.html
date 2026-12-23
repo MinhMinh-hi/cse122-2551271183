@@ -12,7 +12,50 @@
   <header class="site-header">
     <h1 class="site-title text-center fg-primary fw-bold">Khám phá điểm đến</h1>
   </header>
-  <main class="main-content"></main>
+  <main class="main-content">
+    <div class="container tour-container">
+      <div class="carousel carousel-overlay slide rounded overflow-hidden shadow" id="trinh" data-bs-autoplay="true">
+        <div class="carousel-inner">
+          <div class="carousel-item active position-relative">
+            <img class="d-block w-100" src="images/1-vinh-ha-long.jpg" alt="Vịnh Hạ Long" width="1376" height="768">
+            <div class="position-absolute bottom-0 start-50 translate-middle-x mb-12 bg-black bg-opacity-50 fg-white text-center rounded px-7 py-3">
+              <h5>Vịnh Hạ Long</h5>
+              <p class="mb-0">Kỳ quan thiên nhiên thế giới</p>
+            </div>
+          </div>
+          <div class="carousel-item position-relative">
+            <img class="d-block w-100" src="images/2-son-doong.jpg" alt="Hang Sơn Đoòng" width="1376" height="768">
+            <div class="position-absolute bottom-0 start-50 translate-middle-x mb-12 bg-black bg-opacity-50 fg-white text-center rounded px-7 py-3">
+              <h5>Hang Sơn Đoòng</h5>
+              <p class="mb-0">Khám phá lòng đất kỳ vĩ</p>
+            </div>
+          </div>
+          <div class="carousel-item position-relative">
+            <img class="d-block w-100" src="images/3-thac-ban-gioc.jpg" alt="Thác Bản Giốc" width="1376" height="768">
+            <div class="position-absolute bottom-0 start-50 translate-middle-x mb-12 bg-black bg-opacity-50 fg-white text-center rounded px-7 py-3">
+              <h5>Thác Bản Giốc</h5>
+              <p class="mb-0">Vẻ đẹp biên cương Việt Nam</p>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-overlay-controls">
+          <button class="btn-icon btn-subtle theme-secondary" type="button" data-bs-target="#trinh" data-bs-slide="prev">
+            <span class="carousel-icon-prev" aria-hidden="true">‹</span>
+            <span class="visually-hidden">Trước</span>
+          </button>
+          <div class="carousel-indicators">
+            <button type="button" class="active" aria-current="true" data-bs-target="#trinh" data-bs-slide-to="0" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#trinh" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#trinh" data-bs-slide-to="2" aria-label="Slide 3"></button>
+          </div>
+          <button class="btn-icon btn-subtle theme-secondary" type="button" data-bs-target="#trinh" data-bs-slide="next">
+            <span class="carousel-icon-next" aria-hidden="true">›</span>
+            <span class="visually-hidden">Tiếp</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </main>
   <footer class="site-footer"></footer>
   <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
 </body>
