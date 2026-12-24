@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Trang du lịch với thanh điều hướng Navbar và bố cục lưới Grid responsive.">
   <title>Bài 25: Trang du lịch với Navbar &amp; Grid</title>
+  <link rel="icon" href="data:,">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css">
   <link rel="stylesheet" href="css/style.css">
 </head>
@@ -41,31 +42,31 @@
     </section>
     <section class="container pb-7" id="diem-den" aria-label="Danh sách điểm đến">
       <div class="row g-7">
-        <article class="md:col-4">
+        <article class="md:col-4" aria-labelledby="dest-1">
           <div class="card h-100 shadow-sm">
-            <img class="card-img-top" src="images/1-vinh-ha-long.jpg" alt="Vịnh Hạ Long" width="1376" height="768" loading="lazy">
+            <img class="card-img-top" src="images/1-vinh-ha-long.jpg" alt="Vịnh Hạ Long" width="1376" height="768" decoding="async">
             <div class="card-body">
-              <h5 class="card-title">Vịnh Hạ Long</h5>
+              <h5 class="card-title" id="dest-1">Vịnh Hạ Long</h5>
               <p class="card-text fg-3">Kỳ quan thiên nhiên thế giới với hàng nghìn đảo đá vôi.</p>
               <a class="btn btn-outline theme-primary btn-sm align-self-start" href="#diem-den" aria-label="Xem thêm Vịnh Hạ Long">Xem thêm</a>
             </div>
           </div>
         </article>
-        <article class="md:col-4">
+        <article class="md:col-4" aria-labelledby="dest-2">
           <div class="card h-100 shadow-sm">
-            <img class="card-img-top" src="images/3-thac-ban-gioc.jpg" alt="Thác Bản Giốc" width="1376" height="768" loading="lazy">
+            <img class="card-img-top" src="images/3-thac-ban-gioc.jpg" alt="Thác Bản Giốc" width="1376" height="768" loading="lazy" decoding="async">
             <div class="card-body">
-              <h5 class="card-title">Thác Bản Giốc</h5>
+              <h5 class="card-title" id="dest-2">Thác Bản Giốc</h5>
               <p class="card-text fg-3">Thác nước hùng vĩ bậc nhất vùng biên giới phía Bắc.</p>
               <a class="btn btn-outline theme-primary btn-sm align-self-start" href="#diem-den" aria-label="Xem thêm Thác Bản Giốc">Xem thêm</a>
             </div>
           </div>
         </article>
-        <article class="md:col-4">
+        <article class="md:col-4" aria-labelledby="dest-3">
           <div class="card h-100 shadow-sm">
-            <img class="card-img-top" src="images/4-fansipan.jpg" alt="Đỉnh Fansipan" width="1376" height="768" loading="lazy">
+            <img class="card-img-top" src="images/4-fansipan.jpg" alt="Đỉnh Fansipan" width="1376" height="768" loading="lazy" decoding="async">
             <div class="card-body">
-              <h5 class="card-title">Đỉnh Fansipan</h5>
+              <h5 class="card-title" id="dest-3">Đỉnh Fansipan</h5>
               <p class="card-text fg-3">Nóc nhà Đông Dương giữa biển mây Tây Bắc.</p>
               <a class="btn btn-outline theme-primary btn-sm align-self-start" href="#diem-den" aria-label="Xem thêm Đỉnh Fansipan">Xem thêm</a>
             </div>
