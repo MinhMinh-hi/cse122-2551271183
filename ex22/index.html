@@ -6,17 +6,18 @@
   <meta name="description" content="Trang chuyển đổi giao diện Sáng / Tối sử dụng CSS Variables và JavaScript.">
   <meta name="color-scheme" content="dark light">
   <title>Bài 22: Chuyển đổi giao diện Sáng / Tối với CSS Variables &amp; JS</title>
+  <link rel="icon" href="data:,">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body class="toi">
   <header class="site-header thanh-dau">
-    <h1 class="site-title">Chế độ Tối / Sáng</h1>
+    <h1 class="site-title" id="theme-heading">Chế độ Tối / Sáng</h1>
     <button type="button" class="cong-gat" id="cong-gat" role="switch" aria-checked="true" aria-label="Bật tắt chế độ tối">
-      <span class="cham-tron"></span>
+      <span class="cham-tron" aria-hidden="true"></span>
     </button>
   </header>
   <main class="main-content">
-    <section class="theme-section" aria-label="Giới thiệu tính năng chuyển chế độ">
+    <section class="theme-section" aria-labelledby="theme-heading">
       <article class="theme-card">
         <h2 class="theme-card-title">Biến CSS (CSS Variables)</h2>
         <p class="theme-card-text">Toàn bộ màu sắc được khai báo trong <code>:root</code> và ghi đè bằng class <code>.toi</code>.</p>
@@ -30,7 +31,7 @@
         <p class="theme-card-text">Dùng <code>transition</code> để màu nền và chữ chuyển dần, không bị giật.</p>
       </article>
     </section>
-    <p class="theme-status" id="trang-thai" aria-live="polite">Đây là giao diện ở chế độ TỐI (đang bật).</p>
+    <p class="theme-status" id="trang-thai" role="status" aria-live="polite">Đây là giao diện ở chế độ TỐI (đang bật).</p>
   </main>
   <footer class="site-footer">
     <p>Bài 22 – CSE122: Chuyển đổi giao diện Sáng / Tối với CSS Variables &amp; JS.</p>
