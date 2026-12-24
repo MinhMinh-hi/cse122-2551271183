@@ -40,6 +40,34 @@ img {
   height: auto;
 }
 
+.site-header {
+  padding: 24px var(--space-md) 8px;
+  text-align: center;
+}
+
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.nav-link {
+  padding: 6px 16px;
+  border: 1px solid #b3d4f5;
+  border-radius: 999px;
+  background-color: var(--color-card);
+  color: var(--color-blue);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.nav-link[aria-current="page"] {
+  background-color: var(--color-blue);
+  color: var(--color-card);
+}
+
 .main-content {
   max-width: 720px;
   margin: 0 auto;
