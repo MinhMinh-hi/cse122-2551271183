@@ -1,0 +1,27 @@
+:root {
+  --site-bg: #f8fafc;
+  --site-card: #ffffff;
+  --site-border: #e2e8f0;
+  --site-ink: #1f2937;
+  --site-muted: #4b5563;
+  --site-primary: #0d6efd;
+}
+
+body {
+  color: var(--site-ink);
+  background-color: var(--site-bg);
+}
+
+.tab-content {
+  border-color: var(--site-border);
+  background-color: var(--site-card);
+  color: var(--site-ink);
+}
+
+.site-footer {
+  color: var(--site-muted);
+}
+
+:focus-visible {
+  outline: 3px solid var(--site-primary);
+}
