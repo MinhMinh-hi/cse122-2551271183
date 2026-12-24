@@ -1,0 +1,58 @@
+:root {
+  --color-orange: #c2410c;
+  --color-orange-border: #fed7aa;
+  --color-page: #fff7ed;
+  --color-card: #FFFFFF;
+  --color-ink: #1f2937;
+  --color-muted: #4b5563;
+  --color-error: #dc2626;
+  --color-error-bg: #fef2f2;
+  --color-ok: #16a34a;
+  --color-input-border: #d1d5db;
+}
+
+body {
+  color: var(--color-ink);
+  background-color: var(--color-page);
+}
+
+.site-title {
+  color: var(--color-orange);
+}
+
+.site-subtitle,
+.site-footer {
+  color: var(--color-muted);
+}
+
+.the-dk {
+  background-color: var(--color-card);
+  border: 1px solid var(--color-orange-border);
+}
+
+.truong input {
+  background-color: var(--color-card);
+  border: 2px solid var(--color-input-border);
+}
+
+.truong input.loi {
+  border-color: var(--color-error);
+  background-color: var(--color-error-bg);
+}
+
+.truong input.ok {
+  border-color: var(--color-ok);
+}
+
+.tb.loi {
+  color: var(--color-error);
+}
+
+.tb.ok {
+  color: var(--color-ok);
+}
+
+.nut-dang-ky {
+  background-color: var(--color-orange);
+  color: var(--color-card);
+}
