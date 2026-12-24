@@ -45,6 +45,16 @@ img {
   height: auto;
 }
 
+.site-header {
+  padding: 22px var(--space-md) 8px;
+  text-align: center;
+}
+
+.site-title {
+  margin: 0 0 6px;
+  color: var(--color-key-op);
+}
+
 .main-content {
   display: flex;
   justify-content: center;
