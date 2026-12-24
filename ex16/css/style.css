@@ -8,11 +8,50 @@
   --color-done: #9ca3af;
   --color-del-bg: #fde2e2;
   --color-del-ink: #b91c1c;
+  --font-base: "Segoe UI", Tahoma, Verdana, Arial, sans-serif;
+  --space-md: 16px;
+  --radius-app: 12px;
+  --radius-control: 6px;
+  --shadow-app: 0 14px 34px rgba(0, 0, 0, 0.1);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
 }
 
 body {
+  font-family: var(--font-base);
   color: var(--color-ink);
   background-color: var(--color-page);
+  overflow-x: hidden;
+  overflow-x: clip;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.main-content {
+  padding-inline: var(--space-md);
 }
 
 .app-header,
@@ -22,7 +61,9 @@ body {
 }
 
 .ung-dung {
+  border-radius: var(--radius-app);
   background-color: var(--color-card);
+  box-shadow: var(--shadow-app);
 }
 
 .viec {
@@ -38,6 +79,7 @@ body {
 }
 
 .nut-xoa {
+  border-radius: var(--radius-control);
   background-color: var(--color-del-bg);
   color: var(--color-del-ink);
 }
