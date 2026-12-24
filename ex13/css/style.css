@@ -1,0 +1,37 @@
+:root {
+  --color-black: #000000;
+  --color-red: #C62828;
+  --color-blue: #1565C0;
+  --color-page: #f5f5f5;
+  --color-card: #FFFFFF;
+  --color-ink: #1f2937;
+  --color-muted: #4b5563;
+}
+
+body {
+  color: var(--color-ink);
+  background-color: var(--color-page);
+}
+
+.site-title,
+.nav-link {
+  color: var(--color-blue);
+}
+
+.site-subtitle,
+.site-footer {
+  color: var(--color-muted);
+}
+
+.clock-frame {
+  background-color: var(--color-black);
+}
+
+.clock-greeting,
+.clock-note {
+  background-color: var(--color-card);
+}
+
+.clock-greeting {
+  color: var(--color-red);
+}
