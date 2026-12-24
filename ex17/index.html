@@ -5,37 +5,40 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Trang kiểm tra dữ liệu biểu mẫu bằng JavaScript (Form Validation).">
   <title>Bài 17: Kiểm tra dữ liệu biểu mẫu bằng JavaScript (Form Validation)</title>
+  <link rel="icon" href="data:,">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <header class="site-header">
-    <h1 class="site-title">Đăng ký tài khoản</h1>
-    <p class="site-subtitle">Kiểm tra dữ liệu biểu mẫu ngay khi bấm Đăng ký và khi bạn gõ sửa từng ô.</p>
+    <h1 class="site-title" id="form-heading">Đăng ký tài khoản</h1>
+    <p class="site-subtitle">Dữ liệu được kiểm tra bằng JavaScript trước khi gửi.</p>
   </header>
   <main class="main-content">
-    <form class="the-dk" id="form-dk" novalidate>
-      <div class="truong">
-        <label for="ho-ten">Họ và tên</label>
-        <input type="text" id="ho-ten" name="hoTen" placeholder="Nguyễn Văn An" autocomplete="name" maxlength="80" aria-describedby="tb-ho-ten">
-        <div class="tb" id="tb-ho-ten" aria-live="polite"></div>
-      </div>
-      <div class="truong">
-        <label for="email">Email</label>
-        <input type="email" id="email" name="email" placeholder="an.nv@tlu.edu.vn" autocomplete="email" maxlength="120" aria-describedby="tb-email">
-        <div class="tb" id="tb-email" aria-live="polite"></div>
-      </div>
-      <div class="truong">
-        <label for="mat-khau">Mật khẩu</label>
-        <input type="password" id="mat-khau" name="matKhau" placeholder="Tối thiểu 6 ký tự" autocomplete="new-password" minlength="6" maxlength="64" aria-describedby="tb-mat-khau">
-        <div class="tb" id="tb-mat-khau" aria-live="polite"></div>
-      </div>
-      <div class="truong">
-        <label for="xac-nhan">Xác nhận mật khẩu</label>
-        <input type="password" id="xac-nhan" name="xacNhan" placeholder="Nhập lại mật khẩu" autocomplete="new-password" minlength="6" maxlength="64" aria-describedby="tb-xac-nhan">
-        <div class="tb" id="tb-xac-nhan" aria-live="polite"></div>
-      </div>
-      <button type="submit" class="nut-dang-ky">Đăng ký</button>
-    </form>
+    <section class="register-section" aria-labelledby="form-heading">
+      <form class="the-dk" id="form-dk" aria-labelledby="form-heading" novalidate>
+        <div class="truong">
+          <label for="ho-ten">Họ và tên</label>
+          <input type="text" id="ho-ten" name="hoTen" placeholder="Nguyễn Văn An" autocomplete="name" minlength="2" maxlength="80" aria-describedby="tb-ho-ten" required>
+          <div class="tb" id="tb-ho-ten" aria-live="polite"></div>
+        </div>
+        <div class="truong">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="an.nv@tlu.edu.vn" autocomplete="email" maxlength="120" aria-describedby="tb-email" required>
+          <div class="tb" id="tb-email" aria-live="polite"></div>
+        </div>
+        <div class="truong">
+          <label for="mat-khau">Mật khẩu</label>
+          <input type="password" id="mat-khau" name="matKhau" placeholder="Tối thiểu 6 ký tự" autocomplete="new-password" minlength="6" maxlength="64" aria-describedby="tb-mat-khau" required>
+          <div class="tb" id="tb-mat-khau" aria-live="polite"></div>
+        </div>
+        <div class="truong">
+          <label for="xac-nhan">Xác nhận mật khẩu</label>
+          <input type="password" id="xac-nhan" name="xacNhan" placeholder="Nhập lại mật khẩu" autocomplete="new-password" minlength="6" maxlength="64" aria-describedby="tb-xac-nhan" required>
+          <div class="tb" id="tb-xac-nhan" aria-live="polite"></div>
+        </div>
+        <button type="submit" class="nut-dang-ky">Đăng ký</button>
+      </form>
+    </section>
   </main>
   <footer class="site-footer">
     <p>Bài 17 – CSE122: Kiểm tra dữ liệu biểu mẫu bằng JavaScript (Form Validation).</p>
