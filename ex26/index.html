@@ -21,15 +21,15 @@
           <form id="frmClb" class="row g-5" data-bs-validate novalidate>
             <div class="md:col-6 form-field">
               <label class="form-label fw-semibold" for="hoTen">Họ và tên</label>
-              <input class="form-control" type="text" id="hoTen" name="hoTen" placeholder="Nguyễn Văn A" required>
+              <input class="form-control" type="text" id="hoTen" name="hoTen" placeholder="Nguyễn Văn A" autocomplete="name" maxlength="80" required>
             </div>
             <div class="md:col-6 form-field">
               <label class="form-label fw-semibold" for="maSv">Mã sinh viên</label>
-              <input class="form-control" type="text" id="maSv" name="maSv" placeholder="2251172001" required>
+              <input class="form-control" type="text" id="maSv" name="maSv" placeholder="2251172001" autocomplete="off" maxlength="20" required>
             </div>
             <div class="md:col-6 form-field">
               <label class="form-label fw-semibold" for="email">Email</label>
-              <input class="form-control" type="email" id="email" name="email" placeholder="sv@tlu.edu.vn" required>
+              <input class="form-control" type="email" id="email" name="email" placeholder="sv@tlu.edu.vn" autocomplete="email" maxlength="120" required>
             </div>
             <div class="md:col-6 form-field">
               <label class="form-label fw-semibold" for="lop">Lớp</label>
@@ -59,7 +59,7 @@
             </fieldset>
             <div class="col-12">
               <label class="form-label fw-semibold" for="mucTieu">Mục tiêu tham gia</label>
-              <textarea class="form-control" id="mucTieu" name="mucTieu" rows="3" placeholder="Giới thiệu ngắn gọn về bản thân..."></textarea>
+              <textarea class="form-control" id="mucTieu" name="mucTieu" rows="3" maxlength="500" placeholder="Giới thiệu ngắn gọn về bản thân..."></textarea>
             </div>
             <div class="col-12 form-field">
               <input class="check" type="checkbox" id="camKet" name="camKet" checked required>
