@@ -72,16 +72,34 @@ img {
 }
 
 .may-tinh {
+  width: 100%;
+  padding: 14px;
   border-radius: var(--radius-case);
   background-color: var(--color-case);
   box-shadow: var(--shadow-case);
 }
 
 .man-hinh {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 12px;
+  padding: 14px 16px;
   border-radius: var(--radius-key);
   background-color: var(--color-screen);
   color: var(--color-screen-ink);
   font-family: var(--font-mono);
+  text-align: right;
+}
+
+.ban-phim {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.nut-zero {
+  grid-column: span 2;
 }
 
 .nut {
