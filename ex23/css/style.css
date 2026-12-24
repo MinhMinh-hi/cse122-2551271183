@@ -1,0 +1,25 @@
+:root {
+  --color-accent: #2563eb;
+  --color-page: #f8fafc;
+  --color-ink: #0f172a;
+  --color-muted: #475569;
+  --color-caption: #ffffff;
+}
+
+body {
+  color: var(--color-ink);
+  background-color: var(--color-page);
+}
+
+.site-subtitle,
+.site-footer {
+  color: var(--color-muted);
+}
+
+.lop-phu {
+  color: var(--color-caption);
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-accent);
+}
