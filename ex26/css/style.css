@@ -23,7 +23,11 @@ html {
 }
 
 body {
+  margin: 0;
+  min-height: 100vh;
   font-family: var(--font-base);
+  font-size: 16px;
+  line-height: 1.5;
   color: var(--site-ink);
   overflow-x: hidden;
   overflow-x: clip;
@@ -44,6 +48,8 @@ img {
 }
 
 .club-card {
+  width: 100%;
+  max-width: 720px;
   border-radius: var(--radius-card);
   border-color: var(--site-border);
   background-color: var(--site-card);
