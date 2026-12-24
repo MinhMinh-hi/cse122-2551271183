@@ -5,6 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Bố cục cổng thông tin 4 vùng sử dụng CSS Grid Areas.">
   <title>Bài 21: Bố cục cổng thông tin 4 vùng với CSS Grid Areas</title>
+  <link rel="icon" href="data:,">
+  <link rel="preload" as="image" href="images/Nen_banner.jpg">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body class="page-layout">
@@ -28,18 +30,18 @@
         <li class="lesson-topic">Phân tích chuỗi</li>
         <li class="lesson-topic">Tìm và thay thế</li>
       </ul>
-      <div class="lesson-box">
+      <article class="lesson-box" aria-label="Đề bài mẫu">
         <p class="lesson-lead">Thiết kế trang web có nội dung như sau:</p>
         <p class="lesson-center">Trung Tâm Tin học – ĐH KHTN<br>Chào mừng các bạn đến với ngôn ngữ HTML</p>
-      </div>
+      </article>
     </section>
   </main>
   <aside class="ads" aria-label="Quảng cáo">
     <a class="ad-item" href="#noi-dung" aria-label="Quảng cáo 1">
-      <img src="images/Qcao01.gif" alt="Quảng cáo 1" width="160" height="100" loading="lazy">
+      <img src="images/Qcao01.gif" alt="Quảng cáo 1" width="160" height="100" loading="lazy" decoding="async">
     </a>
     <a class="ad-item" href="#noi-dung" aria-label="Quảng cáo 2">
-      <img src="images/Qcao02.gif" alt="Quảng cáo 2" width="160" height="100" loading="lazy">
+      <img src="images/Qcao02.gif" alt="Quảng cáo 2" width="160" height="100" loading="lazy" decoding="async">
     </a>
   </aside>
   <footer class="site-footer">
