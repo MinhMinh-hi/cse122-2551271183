@@ -10,11 +10,39 @@
   --color-ink: #1f2937;
   --color-muted: #4b5563;
   --color-white: #FFFFFF;
+  --font-base: "Segoe UI", Tahoma, Verdana, Arial, sans-serif;
+  --font-mono: Consolas, "Courier New", monospace;
+  --space-md: 16px;
+  --radius-case: 16px;
+  --radius-key: 10px;
+  --shadow-case: 0 20px 50px rgba(0, 0, 0, 0.5);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
 }
 
 body {
+  font-family: var(--font-base);
   color: var(--color-ink);
   background-color: var(--color-page);
+  overflow-x: hidden;
+  overflow-x: clip;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.main-content {
+  padding-inline: var(--space-md);
 }
 
 .site-subtitle,
@@ -23,15 +51,20 @@ body {
 }
 
 .may-tinh {
+  border-radius: var(--radius-case);
   background-color: var(--color-case);
+  box-shadow: var(--shadow-case);
 }
 
 .man-hinh {
+  border-radius: var(--radius-key);
   background-color: var(--color-screen);
   color: var(--color-screen-ink);
+  font-family: var(--font-mono);
 }
 
 .nut {
+  border-radius: var(--radius-key);
   color: var(--color-white);
 }
 
