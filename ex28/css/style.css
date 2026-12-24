@@ -22,11 +22,25 @@ html {
 }
 
 body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
   font-family: var(--font-base);
+  font-size: 16px;
+  line-height: 1.5;
   color: var(--site-ink);
   background-color: var(--site-bg);
   overflow-x: hidden;
   overflow-x: clip;
+}
+
+.main-content {
+  flex: 1;
+}
+
+.tour-container {
+  max-width: 900px;
 }
 
 img {
