@@ -4,6 +4,10 @@
   --the: #f1f5f9;
   --vien: #e2e8f0;
   --nhan: #2563eb;
+  --font-base: "Segoe UI", Tahoma, Verdana, Arial, sans-serif;
+  --space-md: 16px;
+  --radius-card: 12px;
+  --shadow-card: 0 6px 18px rgba(0, 0, 0, 0.08);
 }
 
 body.toi {
@@ -12,16 +16,41 @@ body.toi {
   --the: #1e293b;
   --vien: #334155;
   --nhan: #60a5fa;
+  --shadow-card: 0 6px 18px rgba(0, 0, 0, 0.45);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
 }
 
 body {
+  font-family: var(--font-base);
   color: var(--chu);
   background-color: var(--nen);
+  overflow-x: hidden;
+  overflow-x: clip;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.main-content {
+  padding-inline: var(--space-md);
 }
 
 .theme-card {
+  border-radius: var(--radius-card);
   background-color: var(--the);
   border: 1px solid var(--vien);
+  box-shadow: var(--shadow-card);
 }
 
 .theme-card-title {
