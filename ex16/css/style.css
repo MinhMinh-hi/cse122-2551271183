@@ -1,0 +1,48 @@
+:root {
+  --color-purple: #6d28d9;
+  --color-purple-soft: #ede9fe;
+  --color-page: #f5f3ff;
+  --color-card: #FFFFFF;
+  --color-ink: #1f2937;
+  --color-muted: #4b5563;
+  --color-done: #9ca3af;
+  --color-del-bg: #fde2e2;
+  --color-del-ink: #b91c1c;
+}
+
+body {
+  color: var(--color-ink);
+  background-color: var(--color-page);
+}
+
+.app-header,
+.nut-them {
+  background-color: var(--color-purple);
+  color: var(--color-card);
+}
+
+.ung-dung {
+  background-color: var(--color-card);
+}
+
+.viec {
+  border-bottom: 1px dashed var(--color-purple-soft);
+}
+
+.viec.done .o-kiem {
+  background-color: var(--color-purple);
+}
+
+.viec.done .ten-viec {
+  color: var(--color-done);
+}
+
+.nut-xoa {
+  background-color: var(--color-del-bg);
+  color: var(--color-del-ink);
+}
+
+.chan-trang,
+.site-footer {
+  color: var(--color-muted);
+}
