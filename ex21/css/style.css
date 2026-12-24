@@ -50,12 +50,50 @@ img {
 }
 
 .banner {
+  grid-area: banner;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 20px;
   background-color: var(--color-red);
-  color: var(--color-page);
+  background-image: url("../images/Nen_banner.jpg");
+  background-size: cover;
+  background-position: center;
+  color: #FFFFFF;
+}
+
+.banner-title {
+  margin: 0;
+  color: #FFFFFF;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.45);
 }
 
 .menu {
+  grid-area: menu;
   background-image: linear-gradient(180deg, var(--color-red), var(--color-red-deep));
+}
+
+.menu-list {
+  margin: 0;
+  padding: 8px 0;
+  list-style: none;
+}
+
+.menu-item {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.menu-link {
+  display: block;
+  padding: 12px 18px;
+  color: #FFFFFF;
+  font-size: 0.95rem;
+  text-decoration: none;
+}
+
+.menu-link.is-active {
+  background-color: rgba(255, 255, 255, 0.14);
+  font-weight: 600;
 }
 
 .lesson-title {
