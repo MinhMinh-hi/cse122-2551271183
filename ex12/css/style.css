@@ -1,0 +1,42 @@
+:root {
+  --color-red: #C62828;
+  --color-blue: #1565C0;
+  --color-paper: #FFFFFF;
+  --color-border: #ccc;
+  --color-panel: rgba(255, 255, 255, 0.94);
+  --color-ink: #1f2937;
+  --color-muted: #4b5563;
+  --color-page: #f6f1e3;
+}
+
+body {
+  color: var(--color-ink);
+  background-color: var(--color-page);
+}
+
+.site-title,
+.to-lich .nam,
+.to-lich .ngay,
+.chao {
+  color: var(--color-red);
+}
+
+.nav-link,
+.to-lich .thang,
+.to-lich .thu {
+  color: var(--color-blue);
+}
+
+.site-subtitle,
+.site-footer {
+  color: var(--color-muted);
+}
+
+.khung-bai {
+  background-color: var(--color-panel);
+}
+
+.to-lich {
+  background-color: var(--color-paper);
+  border: 1px solid var(--color-border);
+}
