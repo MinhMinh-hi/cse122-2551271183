@@ -7,11 +7,33 @@
   --color-card: #FFFFFF;
   --color-ink: #1f2937;
   --color-muted: #4b5563;
+  --font-base: "Segoe UI", Tahoma, Verdana, Arial, sans-serif;
+  --space-lg: 24px;
+  --radius-card: 8px;
+  --shadow-card: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
 }
 
 body {
+  font-family: var(--font-base);
   color: var(--color-ink);
   background-color: var(--color-page);
+  overflow-x: hidden;
+  overflow-x: clip;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
 }
 
 .site-header {
@@ -23,13 +45,20 @@ body {
 }
 
 .dan-nhap {
+  padding-inline: var(--space-lg);
   color: var(--color-green-deep);
   border-bottom: 1px solid var(--color-border);
 }
 
+.luoi-ky-quan {
+  padding-inline: var(--space-lg);
+}
+
 .the {
+  border-radius: var(--radius-card);
   background-color: var(--color-card);
   border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-card);
 }
 
 .the h2,
