@@ -16,22 +16,22 @@
     <form class="the-dk" id="form-dk" novalidate>
       <div class="truong">
         <label for="ho-ten">Họ và tên</label>
-        <input type="text" id="ho-ten" name="hoTen" placeholder="Nguyễn Văn An" autocomplete="name" aria-describedby="tb-ho-ten">
+        <input type="text" id="ho-ten" name="hoTen" placeholder="Nguyễn Văn An" autocomplete="name" maxlength="80" aria-describedby="tb-ho-ten">
         <div class="tb" id="tb-ho-ten" aria-live="polite"></div>
       </div>
       <div class="truong">
         <label for="email">Email</label>
-        <input type="email" id="email" name="email" placeholder="an.nv@tlu.edu.vn" autocomplete="email" aria-describedby="tb-email">
+        <input type="email" id="email" name="email" placeholder="an.nv@tlu.edu.vn" autocomplete="email" maxlength="120" aria-describedby="tb-email">
         <div class="tb" id="tb-email" aria-live="polite"></div>
       </div>
       <div class="truong">
         <label for="mat-khau">Mật khẩu</label>
-        <input type="password" id="mat-khau" name="matKhau" placeholder="Tối thiểu 6 ký tự" autocomplete="new-password" aria-describedby="tb-mat-khau">
+        <input type="password" id="mat-khau" name="matKhau" placeholder="Tối thiểu 6 ký tự" autocomplete="new-password" minlength="6" maxlength="64" aria-describedby="tb-mat-khau">
         <div class="tb" id="tb-mat-khau" aria-live="polite"></div>
       </div>
       <div class="truong">
         <label for="xac-nhan">Xác nhận mật khẩu</label>
-        <input type="password" id="xac-nhan" name="xacNhan" placeholder="Nhập lại mật khẩu" autocomplete="new-password" aria-describedby="tb-xac-nhan">
+        <input type="password" id="xac-nhan" name="xacNhan" placeholder="Nhập lại mật khẩu" autocomplete="new-password" minlength="6" maxlength="64" aria-describedby="tb-xac-nhan">
         <div class="tb" id="tb-xac-nhan" aria-live="polite"></div>
       </div>
       <button type="submit" class="nut-dang-ky">Đăng ký</button>
