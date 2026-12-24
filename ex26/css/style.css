@@ -38,11 +38,23 @@ img {
   height: auto;
 }
 
-.site-title {
-  color: var(--site-success);
+.site-header {
+  padding: 0 16px 18px;
+  text-align: center;
 }
 
-.site-subtitle,
+.site-title {
+  margin: 0 0 6px;
+  color: var(--site-success);
+  font-weight: 700;
+}
+
+.site-subtitle {
+  max-width: 520px;
+  margin: 0 auto;
+  color: var(--site-muted);
+}
+
 .site-footer {
   color: var(--site-muted);
 }
