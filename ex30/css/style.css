@@ -1,0 +1,35 @@
+:root {
+  --site-bg: #f8fafc;
+  --site-card: #ffffff;
+  --site-border: #e2e8f0;
+  --site-ink: #1f2937;
+  --site-muted: #4b5563;
+  --site-primary: #0d6efd;
+  --sidebar-from: #1e293b;
+  --sidebar-to: #0f172a;
+}
+
+body {
+  color: var(--site-ink);
+  background-color: var(--site-bg);
+}
+
+.site-title {
+  color: var(--site-primary);
+}
+
+.sidebar {
+  background-image: linear-gradient(180deg, var(--sidebar-from), var(--sidebar-to));
+  color: var(--site-card);
+}
+
+.card {
+  border-color: var(--site-border);
+  background-color: var(--site-card);
+  color: var(--site-ink);
+}
+
+.card-body .fg-3,
+.site-footer {
+  color: var(--site-muted);
+}
