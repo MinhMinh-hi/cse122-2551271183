@@ -6,11 +6,39 @@
   --color-ink: #0f172a;
   --color-muted: #475569;
   --color-border: #e2e8f0;
+  --font-base: "Segoe UI", Tahoma, Verdana, Arial, sans-serif;
+  --space-md: 16px;
+  --radius-plan: 16px;
+  --radius-btn: 10px;
+  --shadow-plan: 0 10px 26px rgba(15, 23, 42, 0.08);
+  --shadow-hot: 0 18px 34px rgba(79, 70, 229, 0.22);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
 }
 
 body {
+  font-family: var(--font-base);
   color: var(--color-ink);
   background-color: var(--color-page);
+  overflow-x: hidden;
+  overflow-x: clip;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.main-content {
+  padding-inline: var(--space-md);
 }
 
 .site-subtitle,
@@ -20,17 +48,24 @@ body {
 }
 
 .plan {
+  border-radius: var(--radius-plan);
   background-color: var(--color-card);
   border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-plan);
 }
 
 .plan.hot {
   border: 2px solid var(--color-indigo);
+  box-shadow: var(--shadow-hot);
 }
 
 .plan-badge {
   background-color: var(--color-indigo-soft);
   color: var(--color-indigo);
+}
+
+.plan-btn {
+  border-radius: var(--radius-btn);
 }
 
 .plan.hot .plan-btn {
