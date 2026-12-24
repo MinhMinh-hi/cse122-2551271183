@@ -5,12 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Ứng dụng Quản lý danh sách việc cần làm (To-do List) sử dụng HTML5, CSS3 và JavaScript.">
   <title>Bài 16: Ứng dụng Quản lý danh sách việc cần làm (To-do List)</title>
+  <link rel="icon" href="data:,">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <header class="site-header app-header">
     <h1 class="site-title" id="app-title">Danh sách việc cần làm</h1>
-    <p class="site-subtitle">Thêm, đánh dấu hoàn thành và xoá công việc — bộ đếm tự động cập nhật.</p>
+    <p class="site-subtitle">Thêm việc mới, đánh dấu hoàn thành hoặc xoá — tất cả bằng JavaScript.</p>
   </header>
   <main class="main-content">
     <article class="ung-dung" aria-labelledby="app-title">
@@ -20,19 +21,8 @@
         <button type="submit" class="nut-them">Thêm</button>
       </form>
 
-      <ul class="danh-sach" id="danh-sach" aria-live="polite">
-        <li class="viec">
-          <span class="o-kiem" aria-hidden="true"></span>
-          <span class="ten-viec">Ôn tập HTML5 Semantic</span>
-          <button type="button" class="nut-xoa">Xoá</button>
-        </li>
-        <li class="viec">
-          <span class="o-kiem" aria-hidden="true"></span>
-          <span class="ten-viec">Luyện CSS Grid &amp; Flexbox</span>
-          <button type="button" class="nut-xoa">Xoá</button>
-        </li>
-      </ul>
-      <p class="chan-trang" id="chan-trang" aria-live="polite">Còn 2 việc chưa hoàn thành</p>
+      <ul class="danh-sach" id="danh-sach" aria-label="Danh sách công việc" aria-live="polite"></ul>
+      <p class="chan-trang" id="chan-trang" role="status" aria-live="polite">Còn 0 việc chưa hoàn thành</p>
     </article>
   </main>
   <footer class="site-footer">
