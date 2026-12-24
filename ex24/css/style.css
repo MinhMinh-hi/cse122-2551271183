@@ -41,6 +41,22 @@ img {
   height: auto;
 }
 
+.site-header {
+  padding: 28px var(--space-md) 12px;
+  text-align: center;
+}
+
+.site-title {
+  margin: 0 0 6px;
+  color: var(--color-ink);
+}
+
+.site-subtitle {
+  max-width: 560px;
+  margin: 0 auto;
+  color: var(--color-muted);
+}
+
 .main-content {
   width: 100%;
   max-width: 1080px;
@@ -48,7 +64,6 @@ img {
   padding-inline: var(--space-md);
 }
 
-.site-subtitle,
 .plan-features,
 .site-footer {
   color: var(--color-muted);
