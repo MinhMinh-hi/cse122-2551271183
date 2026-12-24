@@ -7,11 +7,38 @@
   --color-ink: #1f2937;
   --color-muted: #4b5563;
   --color-page: #f6f1e3;
+  --font-base: "Segoe UI", Tahoma, Verdana, Arial, sans-serif;
+  --space-md: 16px;
+  --radius-panel: 10px;
+  --radius-control: 8px;
+  --shadow-panel: 0 10px 24px rgba(0, 0, 0, 0.18);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
 }
 
 body {
+  font-family: var(--font-base);
   color: var(--color-ink);
   background-color: var(--color-page);
+  overflow-x: hidden;
+  overflow-x: clip;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.main-content {
+  padding-inline: var(--space-md);
 }
 
 .site-title,
@@ -33,10 +60,16 @@ body {
 }
 
 .khung-bai {
+  border-radius: var(--radius-panel);
   background-color: var(--color-panel);
+  box-shadow: var(--shadow-panel);
 }
 
 .to-lich {
   background-color: var(--color-paper);
   border: 1px solid var(--color-border);
+}
+
+.form-lich {
+  border-radius: var(--radius-control);
 }
