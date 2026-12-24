@@ -78,3 +78,8 @@ img {
 .card-body {
   gap: var(--space-sm);
 }
+
+.card-img-top {
+  height: 175px;
+  object-fit: cover;
+}
