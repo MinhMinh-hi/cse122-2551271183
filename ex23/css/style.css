@@ -4,16 +4,47 @@
   --color-ink: #0f172a;
   --color-muted: #475569;
   --color-caption: #ffffff;
+  --font-base: "Segoe UI", Tahoma, Verdana, Arial, sans-serif;
+  --space-md: 16px;
+  --radius-tile: 12px;
+  --shadow-tile: 0 8px 20px rgba(15, 23, 42, 0.16);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
 }
 
 body {
+  font-family: var(--font-base);
   color: var(--color-ink);
   background-color: var(--color-page);
+  overflow-x: hidden;
+  overflow-x: clip;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.main-content {
+  padding-inline: var(--space-md);
 }
 
 .site-subtitle,
 .site-footer {
   color: var(--color-muted);
+}
+
+.o-anh {
+  border-radius: var(--radius-tile);
+  box-shadow: var(--shadow-tile);
 }
 
 .lop-phu {
