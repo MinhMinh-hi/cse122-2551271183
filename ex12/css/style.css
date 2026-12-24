@@ -101,6 +101,10 @@ img {
 }
 
 .khung-bai {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  padding: 18px;
   border-radius: var(--radius-panel);
   background-color: var(--color-panel);
   box-shadow: var(--shadow-panel);
