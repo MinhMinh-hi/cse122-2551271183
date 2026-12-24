@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Form đăng ký CLB Lập trình Web xây dựng với Bootstrap 6.">
   <title>Bài 26: Form đăng ký CLB Lập trình Web với Bootstrap</title>
+  <link rel="icon" href="data:,">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css">
   <link rel="stylesheet" href="css/style.css">
 </head>
@@ -15,8 +16,8 @@
   </header>
   <main class="main-content">
     <div class="container">
-      <section class="card club-card shadow-sm mx-auto" aria-label="Biểu mẫu đăng ký câu lạc bộ">
-        <div class="card-header bg-success fg-contrast-success fw-bold fs-lg text-center">Đăng ký Câu lạc bộ Lập trình Web</div>
+      <section class="card club-card shadow-sm mx-auto" aria-labelledby="club-form-heading">
+        <h2 class="card-header bg-success fg-contrast-success fw-bold fs-lg text-center mb-0" id="club-form-heading">Đăng ký Câu lạc bộ Lập trình Web</h2>
         <div class="card-body p-7">
           <form id="frmClb" class="row g-5" data-bs-validate novalidate>
             <div class="md:col-6 form-field">
@@ -57,7 +58,7 @@
                 </div>
               </div>
             </fieldset>
-            <div class="col-12">
+            <div class="col-12 form-field">
               <label class="form-label fw-semibold" for="mucTieu">Mục tiêu tham gia</label>
               <textarea class="form-control" id="mucTieu" name="mucTieu" rows="3" maxlength="500" placeholder="Giới thiệu ngắn gọn về bản thân..."></textarea>
             </div>
@@ -70,7 +71,7 @@
               <button class="btn-solid theme-success" type="submit">Đăng ký ngay</button>
             </div>
           </form>
-          <div id="ketQua" class="alert theme-success mt-5 mb-0 d-none" role="alert"></div>
+          <div id="ketQua" class="alert theme-success mt-5 mb-0 d-none" role="alert" aria-live="polite"></div>
         </div>
       </section>
     </div>
