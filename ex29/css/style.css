@@ -1,0 +1,34 @@
+:root {
+  --site-bg: #f8fafc;
+  --site-card: #ffffff;
+  --site-border: #e2e8f0;
+  --site-ink: #1f2937;
+  --site-muted: #4b5563;
+  --site-primary: #0d6efd;
+  --site-accent: #2563eb;
+}
+
+body {
+  color: var(--site-ink);
+  background-color: var(--site-bg);
+}
+
+.site-title {
+  color: var(--site-primary);
+}
+
+.site-subtitle,
+.site-footer {
+  color: var(--site-muted);
+}
+
+#bang-ket-qua {
+  border-color: var(--site-border);
+  background-color: var(--site-card);
+}
+
+.pagination .page-item.active .page-link {
+  border-color: var(--site-accent);
+  background-color: var(--site-accent);
+  color: var(--site-card);
+}
