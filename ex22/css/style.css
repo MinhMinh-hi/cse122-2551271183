@@ -1,0 +1,33 @@
+:root {
+  --nen: #ffffff;
+  --chu: #0f172a;
+  --the: #f1f5f9;
+  --vien: #e2e8f0;
+  --nhan: #2563eb;
+}
+
+body.toi {
+  --nen: #0f172a;
+  --chu: #e2e8f0;
+  --the: #1e293b;
+  --vien: #334155;
+  --nhan: #60a5fa;
+}
+
+body {
+  color: var(--chu);
+  background-color: var(--nen);
+}
+
+.theme-card {
+  background-color: var(--the);
+  border: 1px solid var(--vien);
+}
+
+.theme-card-title {
+  color: var(--nhan);
+}
+
+body.toi .cong-gat {
+  background-color: var(--nhan);
+}
