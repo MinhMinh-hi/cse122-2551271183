@@ -9,11 +9,38 @@
   --color-error-bg: #fef2f2;
   --color-ok: #16a34a;
   --color-input-border: #d1d5db;
+  --font-base: "Segoe UI", Tahoma, Verdana, Arial, sans-serif;
+  --space-md: 16px;
+  --radius-form: 12px;
+  --radius-control: 8px;
+  --shadow-form: 0 10px 26px rgba(0, 0, 0, 0.08);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
 }
 
 body {
+  font-family: var(--font-base);
   color: var(--color-ink);
   background-color: var(--color-page);
+  overflow-x: hidden;
+  overflow-x: clip;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.main-content {
+  padding-inline: var(--space-md);
 }
 
 .site-title {
@@ -26,11 +53,14 @@ body {
 }
 
 .the-dk {
+  border-radius: var(--radius-form);
   background-color: var(--color-card);
   border: 1px solid var(--color-orange-border);
+  box-shadow: var(--shadow-form);
 }
 
 .truong input {
+  border-radius: var(--radius-control);
   background-color: var(--color-card);
   border: 2px solid var(--color-input-border);
 }
@@ -53,6 +83,7 @@ body {
 }
 
 .nut-dang-ky {
+  border-radius: var(--radius-control);
   background-color: var(--color-orange);
   color: var(--color-card);
 }
