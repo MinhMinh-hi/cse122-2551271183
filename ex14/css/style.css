@@ -65,10 +65,16 @@ img {
 }
 
 .luoi-ky-quan {
-  padding-inline: var(--space-lg);
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  padding: 20px var(--space-lg);
 }
 
 .the {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
   border-radius: var(--radius-card);
   background-color: var(--color-card);
   border: 1px solid var(--color-border);
