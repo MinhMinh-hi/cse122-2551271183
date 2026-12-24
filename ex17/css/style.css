@@ -76,10 +76,20 @@ img {
 }
 
 .the-dk {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  padding: 28px;
   border-radius: var(--radius-form);
   background-color: var(--color-card);
   border: 1px solid var(--color-orange-border);
   box-shadow: var(--shadow-form);
+}
+
+.truong {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 14px;
 }
 
 .truong input {
