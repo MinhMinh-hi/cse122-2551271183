@@ -60,14 +60,38 @@ img {
   padding: 0 var(--space-md) 28px;
 }
 
-.app-header,
+.app-header {
+  max-width: 600px;
+  margin: 28px auto 0;
+  padding: 20px 24px;
+  border-radius: var(--radius-app) var(--radius-app) 0 0;
+  background-color: var(--color-purple);
+  color: var(--color-card);
+  box-shadow: 0 -2px 14px rgba(0, 0, 0, 0.04);
+}
+
+@media (max-width: 632px) {
+  .app-header {
+    margin-inline: var(--space-md);
+  }
+}
+
+.site-title {
+  margin: 0 0 4px;
+}
+
+.site-subtitle {
+  margin: 0;
+  color: var(--color-purple-soft);
+}
+
 .nut-them {
   background-color: var(--color-purple);
   color: var(--color-card);
 }
 
 .ung-dung {
-  border-radius: var(--radius-app);
+  border-radius: 0 0 var(--radius-app) var(--radius-app);
   background-color: var(--color-card);
   box-shadow: var(--shadow-app);
 }
