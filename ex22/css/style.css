@@ -47,6 +47,51 @@ img {
   height: auto;
 }
 
+.thanh-dau {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  width: 100%;
+  max-width: 760px;
+  margin-inline: auto;
+  padding: 24px var(--space-md) 18px;
+}
+
+.site-title {
+  margin: 0;
+  color: var(--chu);
+}
+
+.cong-gat {
+  position: relative;
+  flex-shrink: 0;
+  width: 64px;
+  height: 32px;
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  background-color: var(--vien);
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.cham-tron {
+  position: absolute;
+  top: 4px;
+  left: 4px;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background-color: #ffffff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
+  transition: transform 0.3s ease;
+}
+
+body.toi .cham-tron {
+  transform: translateX(32px);
+}
+
 .main-content {
   width: 100%;
   max-width: 760px;
