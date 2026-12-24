@@ -5,18 +5,19 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Bảng giá dịch vụ 3 gói chuyên nghiệp (Pricing Table) thiết kế bằng HTML5 và CSS3.">
   <title>Bài 24: Bảng giá dịch vụ 3 gói chuyên nghiệp (Pricing Table)</title>
+  <link rel="icon" href="data:,">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <header class="site-header">
-    <h1 class="site-title">Bảng giá khoá học</h1>
+    <h1 class="site-title" id="pricing-heading">Bảng giá khoá học</h1>
     <p class="site-subtitle">Chọn gói phù hợp — hiệu ứng chuyển động và làm nổi bật gói phổ biến.</p>
   </header>
   <main class="main-content">
-    <section class="pricing" aria-label="Các gói dịch vụ">
-      <article class="plan">
+    <section class="pricing" aria-labelledby="pricing-heading">
+      <article class="plan" aria-labelledby="plan-starter">
         <span class="plan-badge">CƠ BẢN</span>
-        <h2 class="plan-name">Starter</h2>
+        <h2 class="plan-name" id="plan-starter">Starter</h2>
         <p class="plan-price"><strong>0</strong> đ</p>
         <ul class="plan-features">
           <li>12 bài HTML/CSS</li>
@@ -25,9 +26,9 @@
         </ul>
         <button type="button" class="plan-btn" aria-label="Bắt đầu gói Starter">Bắt đầu</button>
       </article>
-      <article class="plan hot">
+      <article class="plan hot" aria-labelledby="plan-pro">
         <span class="plan-badge">PHỔ BIẾN NHẤT</span>
-        <h2 class="plan-name">Pro</h2>
+        <h2 class="plan-name" id="plan-pro">Pro</h2>
         <p class="plan-price"><strong>499</strong> k/tháng</p>
         <ul class="plan-features">
           <li>30 bài HTML/CSS/JS</li>
@@ -37,9 +38,9 @@
         </ul>
         <button type="button" class="plan-btn" aria-label="Đăng ký ngay gói Pro">Đăng ký ngay</button>
       </article>
-      <article class="plan">
+      <article class="plan" aria-labelledby="plan-team">
         <span class="plan-badge">NÂNG CAO</span>
-        <h2 class="plan-name">Team</h2>
+        <h2 class="plan-name" id="plan-team">Team</h2>
         <p class="plan-price"><strong>1.2</strong> tr/tháng</p>
         <ul class="plan-features">
           <li>Mọi quyền lợi gói Pro</li>
