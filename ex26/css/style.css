@@ -1,0 +1,33 @@
+:root {
+  --site-ink: #1f2937;
+  --site-muted: #4b5563;
+  --site-card: #ffffff;
+  --site-border: #e2e8f0;
+  --site-success: #198754;
+  --site-input-bg: #ffffff;
+  --site-input-border: #cbd5e1;
+}
+
+body {
+  color: var(--site-ink);
+}
+
+.site-title {
+  color: var(--site-success);
+}
+
+.site-subtitle,
+.site-footer {
+  color: var(--site-muted);
+}
+
+.club-card {
+  border-color: var(--site-border);
+  background-color: var(--site-card);
+}
+
+.club-card .form-control {
+  border-color: var(--site-input-border);
+  background-color: var(--site-input-bg);
+  color: var(--site-ink);
+}
