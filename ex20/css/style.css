@@ -6,11 +6,38 @@
   --color-ink: #1f2937;
   --color-muted: #4b5563;
   --color-border: #cbd5e1;
+  --font-base: "Segoe UI", Tahoma, Verdana, Arial, sans-serif;
+  --space-md: 16px;
+  --radius-stage: 12px;
+  --radius-btn: 8px;
+  --shadow-card: 0 10px 26px rgba(0, 0, 0, 0.1);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
 }
 
 body {
+  font-family: var(--font-base);
   color: var(--color-ink);
   background-color: var(--color-page);
+  overflow-x: hidden;
+  overflow-x: clip;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.main-content {
+  padding-inline: var(--space-md);
 }
 
 .site-subtitle,
@@ -20,12 +47,19 @@ body {
 }
 
 .lab-section {
+  border-radius: var(--radius-stage);
   background-color: var(--color-card);
   border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-card);
 }
 
 .khung-anh {
+  border-radius: var(--radius-stage);
   background-color: var(--color-stage);
+}
+
+.nut-hieu-ung {
+  border-radius: var(--radius-btn);
 }
 
 .nut-hieu-ung.is-active {
