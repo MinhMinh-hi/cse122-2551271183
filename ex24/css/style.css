@@ -61,7 +61,15 @@ img {
   width: 100%;
   max-width: 1080px;
   margin-inline: auto;
-  padding-inline: var(--space-md);
+  padding: 20px var(--space-md) 32px;
+}
+
+.pricing {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  align-items: stretch;
+  padding-top: 12px;
 }
 
 .plan-features,
@@ -70,10 +78,15 @@ img {
 }
 
 .plan {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 26px 22px;
   border-radius: var(--radius-plan);
   background-color: var(--color-card);
   border: 1px solid var(--color-border);
   box-shadow: var(--shadow-plan);
+  text-align: center;
 }
 
 .plan.hot {
