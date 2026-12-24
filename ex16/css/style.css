@@ -91,9 +91,21 @@ img {
 }
 
 .ung-dung {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto;
+  overflow: hidden;
   border-radius: 0 0 var(--radius-app) var(--radius-app);
   background-color: var(--color-card);
   box-shadow: var(--shadow-app);
+}
+
+.danh-sach {
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
 
 .viec {
