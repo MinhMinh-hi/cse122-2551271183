@@ -43,6 +43,23 @@ img {
   height: auto;
 }
 
+.site-header {
+  max-width: 592px;
+  margin: 0 auto;
+  padding: 24px var(--space-md) 8px;
+  text-align: center;
+}
+
+.site-title {
+  margin: 0 0 6px;
+  color: var(--color-orange);
+}
+
+.site-subtitle {
+  margin: 0;
+  color: var(--color-muted);
+}
+
 .main-content {
   display: flex;
   justify-content: center;
@@ -54,11 +71,6 @@ img {
   max-width: 560px;
 }
 
-.site-title {
-  color: var(--color-orange);
-}
-
-.site-subtitle,
 .site-footer {
   color: var(--color-muted);
 }
