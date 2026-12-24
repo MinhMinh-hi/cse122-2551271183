@@ -46,11 +46,16 @@ img {
 }
 
 .site-header {
+  padding: 18px var(--space-lg);
   background-color: var(--color-green-dark);
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
 }
 
 .site-title {
+  margin: 0;
   color: var(--color-yellow);
+  letter-spacing: 0.02em;
 }
 
 .dan-nhap {
