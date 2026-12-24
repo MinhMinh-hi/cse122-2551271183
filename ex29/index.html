@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Bảng dữ liệu sinh viên kết hợp phân trang (Pagination) sử dụng Bootstrap 6.">
   <title>Bài 29: Bảng dữ liệu sinh viên &amp; Phân trang</title>
+  <link rel="icon" href="data:,">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css">
   <link rel="stylesheet" href="css/style.css">
 </head>
@@ -15,14 +16,15 @@
   </header>
   <main class="main-content">
     <div class="container py-7">
-      <section class="card shadow-sm" id="bang-ket-qua" aria-label="Bảng kết quả học tập học kỳ 2 năm 2026">
+      <section class="card shadow-sm" id="bang-ket-qua" aria-labelledby="results-heading">
         <div class="card-body p-7">
           <div class="d-flex justify-content-between align-items-center mb-5">
-            <h4 class="fw-bold mb-0">Bảng kết quả học tập</h4>
+            <h4 class="fw-bold mb-0" id="results-heading">Bảng kết quả học tập</h4>
             <span class="badge badge-lg theme-primary">Học kỳ 2 - 2026</span>
           </div>
           <div class="table-responsive">
             <table class="table table-striped table-hover align-middle">
+              <caption class="visually-hidden">Danh sách điểm trung bình và trạng thái học tập của 5 sinh viên học kỳ 2 năm 2026</caption>
               <thead data-bs-theme="dark">
                 <tr>
                   <th scope="col">#</th>
@@ -79,11 +81,11 @@
           </div>
           <nav class="mt-5" aria-label="Phân trang kết quả học tập">
             <ul class="pagination justify-content-center mb-0">
-              <li class="page-item disabled"><a class="page-link" href="#bang-ket-qua" aria-disabled="true" aria-label="Trang trước">Trước</a></li>
+              <li class="page-item disabled"><a class="page-link" href="#bang-ket-qua" aria-disabled="true" tabindex="-1" aria-label="Trang trước" data-nav="prev">Trước</a></li>
               <li class="page-item active"><a class="page-link" href="#bang-ket-qua" aria-current="page" aria-label="Trang 1" data-page="1">1</a></li>
               <li class="page-item"><a class="page-link" href="#bang-ket-qua" aria-label="Trang 2" data-page="2">2</a></li>
               <li class="page-item"><a class="page-link" href="#bang-ket-qua" aria-label="Trang 3" data-page="3">3</a></li>
-              <li class="page-item"><a class="page-link" href="#bang-ket-qua" aria-label="Trang sau">Sau</a></li>
+              <li class="page-item"><a class="page-link" href="#bang-ket-qua" aria-label="Trang sau" data-nav="next">Sau</a></li>
             </ul>
           </nav>
         </div>
@@ -96,22 +98,63 @@
   <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
   <script type="module">
     const pageLinks = Array.from(document.querySelectorAll('.pagination [data-page]'));
+    const prevLink = document.querySelector('.pagination [data-nav="prev"]');
+    const nextLink = document.querySelector('.pagination [data-nav="next"]');
+    let activePage = 1;
+
+    function setActivePage(pageNumber) {
+      const targetLink = pageLinks.find((item) => Number(item.dataset.page) === pageNumber);
+      if (!targetLink) {
+        return;
+      }
+      activePage = pageNumber;
+      pageLinks.forEach((item) => {
+        const isCurrent = item === targetLink;
+        item.closest('.page-item').classList.toggle('active', isCurrent);
+        if (isCurrent) {
+          item.setAttribute('aria-current', 'page');
+        } else {
+          item.removeAttribute('aria-current');
+        }
+      });
+      if (prevLink) {
+        const atFirst = activePage <= 1;
+        prevLink.closest('.page-item').classList.toggle('disabled', atFirst);
+        prevLink.setAttribute('aria-disabled', String(atFirst));
+        prevLink.tabIndex = atFirst ? -1 : 0;
+      }
+      if (nextLink) {
+        const atLast = activePage >= pageLinks.length;
+        nextLink.closest('.page-item').classList.toggle('disabled', atLast);
+        nextLink.setAttribute('aria-disabled', String(atLast));
+        nextLink.tabIndex = atLast ? -1 : 0;
+      }
+    }
 
     pageLinks.forEach((link) => {
       link.addEventListener('click', (event) => {
         event.preventDefault();
-        const currentItem = link.closest('.page-item');
-
-        pageLinks.forEach((item) => {
-          const pageItem = item.closest('.page-item');
-          pageItem.classList.remove('active');
-          item.removeAttribute('aria-current');
-        });
-
-        currentItem.classList.add('active');
-        link.setAttribute('aria-current', 'page');
+        setActivePage(Number(link.dataset.page));
       });
     });
+
+    if (prevLink) {
+      prevLink.addEventListener('click', (event) => {
+        event.preventDefault();
+        if (activePage > 1) {
+          setActivePage(activePage - 1);
+        }
+      });
+    }
+
+    if (nextLink) {
+      nextLink.addEventListener('click', (event) => {
+        event.preventDefault();
+        if (activePage < pageLinks.length) {
+          setActivePage(activePage + 1);
+        }
+      });
+    }
   </script>
 </body>
 </html>
