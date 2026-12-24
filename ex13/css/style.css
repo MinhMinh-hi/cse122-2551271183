@@ -6,11 +6,38 @@
   --color-card: #FFFFFF;
   --color-ink: #1f2937;
   --color-muted: #4b5563;
+  --font-base: "Segoe UI", Tahoma, Verdana, Arial, sans-serif;
+  --space-md: 16px;
+  --radius-large: 24px;
+  --radius-card: 16px;
+  --shadow-card: 0 8px 22px rgba(0, 0, 0, 0.12);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
 }
 
 body {
+  font-family: var(--font-base);
   color: var(--color-ink);
   background-color: var(--color-page);
+  overflow-x: hidden;
+  overflow-x: clip;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.main-content {
+  padding-inline: var(--space-md);
 }
 
 .site-title,
@@ -24,12 +51,15 @@ body {
 }
 
 .clock-frame {
+  border-radius: var(--radius-large);
   background-color: var(--color-black);
 }
 
 .clock-greeting,
 .clock-note {
+  border-radius: var(--radius-card);
   background-color: var(--color-card);
+  box-shadow: var(--shadow-card);
 }
 
 .clock-greeting {
