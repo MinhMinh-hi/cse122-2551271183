@@ -1,0 +1,52 @@
+:root {
+  --color-case: #111827;
+  --color-screen: #022c22;
+  --color-screen-ink: #4ade80;
+  --color-key: #25313f;
+  --color-key-op: #0d6efd;
+  --color-key-clear: #dc2626;
+  --color-key-equal: #16a34a;
+  --color-page: #f3f4f6;
+  --color-ink: #1f2937;
+  --color-muted: #4b5563;
+  --color-white: #FFFFFF;
+}
+
+body {
+  color: var(--color-ink);
+  background-color: var(--color-page);
+}
+
+.site-subtitle,
+.site-footer {
+  color: var(--color-muted);
+}
+
+.may-tinh {
+  background-color: var(--color-case);
+}
+
+.man-hinh {
+  background-color: var(--color-screen);
+  color: var(--color-screen-ink);
+}
+
+.nut {
+  color: var(--color-white);
+}
+
+.nut-so {
+  background-color: var(--color-key);
+}
+
+.nut-phep {
+  background-color: var(--color-key-op);
+}
+
+.nut-c {
+  background-color: var(--color-key-clear);
+}
+
+.nut-bang {
+  background-color: var(--color-key-equal);
+}
