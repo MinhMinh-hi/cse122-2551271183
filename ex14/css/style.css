@@ -1,0 +1,43 @@
+:root {
+  --color-green-dark: #2E7D32;
+  --color-green-deep: #1b5e20;
+  --color-yellow: #FFEB3B;
+  --color-border: #e0e6df;
+  --color-page: #FFFFFF;
+  --color-card: #FFFFFF;
+  --color-ink: #1f2937;
+  --color-muted: #4b5563;
+}
+
+body {
+  color: var(--color-ink);
+  background-color: var(--color-page);
+}
+
+.site-header {
+  background-color: var(--color-green-dark);
+}
+
+.site-title {
+  color: var(--color-yellow);
+}
+
+.dan-nhap {
+  color: var(--color-green-deep);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.the {
+  background-color: var(--color-card);
+  border: 1px solid var(--color-border);
+}
+
+.the h2,
+.footer-nav a {
+  color: var(--color-green-dark);
+}
+
+.the p,
+.site-footer {
+  color: var(--color-muted);
+}
