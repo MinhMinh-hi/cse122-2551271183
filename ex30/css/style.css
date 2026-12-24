@@ -47,16 +47,30 @@ img {
 }
 
 .site-header {
-  padding-inline: var(--space-md);
+  padding: 16px var(--space-md);
+  border-bottom: 1px solid var(--site-border);
+  background-color: var(--site-card);
+  text-align: center;
 }
 
 .site-title {
+  margin: 0;
   color: var(--site-primary);
+  font-weight: 700;
 }
 
 .sidebar {
   background-image: linear-gradient(180deg, var(--sidebar-from), var(--sidebar-to));
   color: var(--site-card);
+}
+
+.sidebar h5 {
+  margin: 0;
+}
+
+.sidebar .nav-link {
+  color: #ffffff;
+  text-align: left;
 }
 
 .card {
