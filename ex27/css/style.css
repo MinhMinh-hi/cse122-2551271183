@@ -45,11 +45,23 @@ img {
   height: auto;
 }
 
-.site-title {
-  color: var(--site-danger);
+.site-header {
+  padding: 24px 16px 14px;
+  text-align: center;
 }
 
-.site-subtitle,
+.site-title {
+  margin: 0 0 6px;
+  color: var(--site-danger);
+  font-weight: 700;
+}
+
+.site-subtitle {
+  max-width: 560px;
+  margin: 0 auto;
+  color: var(--site-muted);
+}
+
 .card .card-text.fg-3,
 .site-footer {
   color: var(--site-muted);
