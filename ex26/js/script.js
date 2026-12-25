@@ -14,5 +14,18 @@
     return;
   }
 
-  window.__ex26Ready = Boolean(goalEl);
+  var EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+  function getSelectedSkill() {
+    var checked = formEl.querySelector('input[name="kn"]:checked');
+    return checked ? checked.value : 'HTML5 / CSS3';
+  }
+
+  function showAlert(isError, message) {
+    resultEl.classList.remove('d-none', 'theme-success', 'theme-danger');
+    resultEl.classList.add(isError ? 'theme-danger' : 'theme-success');
+    resultEl.textContent = message;
+  }
+
+  window.__ex26Helpers = { getSelectedSkill: getSelectedSkill, showAlert: showAlert, emailRe: EMAIL_RE };
 })();
