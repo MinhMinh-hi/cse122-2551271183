@@ -175,3 +175,12 @@ img {
   max-width: 100%;
   min-width: 0;
 }
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-page: #0f172a;
+    --color-ink: #f1f5f9;
+    --color-muted: #cbd5e1;
+    --shadow-tile: 0 8px 22px rgba(0, 0, 0, 0.55);
+  }
+}
