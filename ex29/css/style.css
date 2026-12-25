@@ -78,3 +78,13 @@ img {
   background-color: var(--site-accent);
   color: var(--site-card);
 }
+
+#bang-ket-qua .table {
+  min-width: 640px;
+  margin-bottom: 0;
+}
+
+.pagination {
+  flex-wrap: wrap;
+  gap: 6px;
+}
