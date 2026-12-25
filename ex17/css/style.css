@@ -215,3 +215,16 @@ img {
   max-width: 100%;
   min-width: 0;
 }
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-orange-border: #7c2d12;
+    --color-page: #0f172a;
+    --color-card: #1e293b;
+    --color-ink: #f1f5f9;
+    --color-muted: #cbd5e1;
+    --color-error-bg: #450a0a;
+    --color-input-border: #475569;
+    --shadow-form: 0 10px 26px rgba(0, 0, 0, 0.55);
+  }
+}
