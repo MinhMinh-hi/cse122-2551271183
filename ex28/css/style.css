@@ -146,3 +146,10 @@ img {
     font-size: 0.9rem;
   }
 }
+
+@media (max-width: 390px) {
+  .carousel-caption {
+    padding: 8px 10px;
+    font-size: 0.85rem;
+  }
+}
