@@ -55,7 +55,7 @@
     return setFieldState(fields.confirm, true, 'Mật khẩu khớp.');
   }
 
-  fields.name.input.addEventListener('blur', validateName);
+  fields.name.input.addEventListener('input', validateName);
   fields.email.input.addEventListener('blur', validateEmail);
   fields.pass.input.addEventListener('input', function () {
     validatePass();
