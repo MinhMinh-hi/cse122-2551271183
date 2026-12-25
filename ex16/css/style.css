@@ -286,3 +286,11 @@ img {
     padding: 12px 14px;
   }
 }
+
+.site-header,
+.main-content,
+.khung-app,
+.danh-sach {
+  max-width: 100%;
+  min-width: 0;
+}
