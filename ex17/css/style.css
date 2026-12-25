@@ -119,4 +119,29 @@ img {
   border-radius: var(--radius-control);
   background-color: var(--color-orange);
   color: var(--color-card);
+  cursor: pointer;
+}
+
+.truong input,
+.nut-dang-ky {
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease, filter 0.15s ease;
+}
+
+.truong input:not(.loi):hover {
+  border-color: var(--color-orange);
+}
+
+.truong input:not(.loi):focus-visible {
+  border-color: var(--color-orange);
+  box-shadow: 0 0 0 3px var(--color-orange-border);
+  outline: none;
+}
+
+.nut-dang-ky:hover {
+  filter: brightness(0.95);
+}
+
+.nut-dang-ky:focus-visible {
+  outline: 3px solid var(--color-orange);
+  outline-offset: 2px;
 }
