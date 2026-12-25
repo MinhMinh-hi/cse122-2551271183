@@ -286,3 +286,16 @@ main,
     --shadow-card: 0 10px 26px rgba(0, 0, 0, 0.55);
   }
 }
+
+@media (prefers-color-scheme: dark) {
+  .nut-hieu-ung {
+    background-color: #334155;
+    color: #f8fafc;
+    border-color: #475569;
+  }
+
+  .nut-hieu-ung.dang-chon {
+    background-color: var(--color-accent);
+    color: #ffffff;
+  }
+}
