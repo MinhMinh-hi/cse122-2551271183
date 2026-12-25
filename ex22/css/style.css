@@ -121,3 +121,12 @@ body.toi .cham-tron {
 body.toi .cong-gat {
   background-color: var(--nhan);
 }
+
+.cong-gat:hover {
+  filter: brightness(0.95);
+}
+
+.cong-gat:focus-visible {
+  outline: 3px solid var(--nhan);
+  outline-offset: 3px;
+}
