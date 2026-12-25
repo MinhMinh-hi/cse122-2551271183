@@ -90,3 +90,23 @@ img {
 .site-footer {
   color: var(--color-muted);
 }
+
+.the,
+.footer-nav a {
+  transition: transform 0.2s ease, box-shadow 0.2s ease, color 0.2s ease;
+}
+
+.the:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.14);
+}
+
+.footer-nav a:hover {
+  color: var(--color-green-deep);
+  text-decoration-thickness: 2px;
+}
+
+.footer-nav a:focus-visible {
+  outline: 3px solid var(--color-green-dark);
+  outline-offset: 3px;
+}
