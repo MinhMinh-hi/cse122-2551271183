@@ -178,3 +178,13 @@ img {
     padding: 16px 12px !important;
   }
 }
+
+@media (max-width: 390px) {
+  #tong-quan .card-body {
+    padding: 14px;
+  }
+
+  #tong-quan .btn-solid {
+    width: 100%;
+  }
+}
