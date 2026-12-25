@@ -32,3 +32,4 @@ Mỗi bài tập nằm trong thư mục `exXX/` với cấu trúc chuẩn (`inde
 | `ex20` | Phòng thí nghiệm hiệu ứng ảnh CSS3 & SVG Filter | [Xem demo](docs/demos/ex20.png) |
 | `ex21` | Bố cục cổng thông tin 4 vùng với CSS Grid Areas | [Xem demo](docs/demos/ex21.png) |
 | `ex22` | Chuyển đổi giao diện Sáng / Tối với CSS Variables & JS | [Xem demo](docs/demos/ex22.png) |
+| `ex23` | Thư viện ảnh nghệ thuật với hiệu ứng Hover Zoom | [Xem demo](docs/demos/ex23.png) |
