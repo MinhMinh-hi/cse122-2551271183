@@ -285,3 +285,15 @@ img {
   max-width: 100%;
   min-width: 0;
 }
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-paper: #1e293b;
+    --color-border: #334155;
+    --color-panel: rgba(15, 23, 42, 0.94);
+    --color-ink: #f1f5f9;
+    --color-muted: #cbd5e1;
+    --color-page: #0f172a;
+    --shadow-panel: 0 10px 24px rgba(0, 0, 0, 0.55);
+  }
+}
