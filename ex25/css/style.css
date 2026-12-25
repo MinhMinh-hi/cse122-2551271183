@@ -215,3 +215,7 @@ html {
   margin-top: auto;
   align-self: flex-start;
 }
+
+.navbar .nav-link {
+  border-radius: 6px;
+}
