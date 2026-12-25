@@ -134,3 +134,13 @@ img {
 .site-footer p {
   margin: 0;
 }
+
+.club-card .form-control::placeholder {
+  color: var(--site-muted);
+}
+
+@media (max-width: 480px) {
+  .club-card .card-body {
+    padding: 20px 16px !important;
+  }
+}
