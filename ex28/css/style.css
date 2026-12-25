@@ -135,4 +135,14 @@ img {
   .carousel .carousel-item img {
     height: 230px;
   }
+
+  .tour-container .nav-tabs {
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .tour-container .nav-link {
+    padding: 8px 12px;
+    font-size: 0.9rem;
+  }
 }
