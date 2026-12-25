@@ -112,10 +112,73 @@
     return Math.round(out * 1e10) / 1e10;
   }
 
-  function safeEvaluate(raw) {
-    var norm = normalizeExpr(raw);
-    return evaluateTokens(tokenize(norm));
+  function updateDisplay(displayExpr, displayResult) {
+    exprEl.textContent = displayExpr;
+    resultEl.textContent = displayResult;
   }
 
-  window.__ex15Eval = safeEvaluate;
+  function insertParen() {
+    var openCount = (expression.match(/\(/g) || []).length;
+    var closeCount = (expression.match(/\)/g) || []).length;
+    var last = expression.slice(-1);
+    if (openCount > closeCount && /[0-9)%]$/.test(last)) {
+      expression += ')';
+    } else {
+      expression += '(';
+    }
+  }
+
+  function handleAction(action, value) {
+    if (action === 'clear') {
+      expression = '';
+      justEvaluated = false;
+      updateDisplay('', '0');
+      return;
+    }
+
+    if (action === 'paren') {
+      if (justEvaluated) {
+        expression = '';
+        justEvaluated = false;
+      }
+      insertParen();
+      updateDisplay(expression, resultEl.textContent);
+      return;
+    }
+
+    if (action === 'equals') {
+      if (!expression.trim()) {
+        return;
+      }
+      try {
+        var val = evaluateTokens(tokenize(normalizeExpr(expression)));
+        updateDisplay(expression, String(val));
+        expression = String(val);
+        justEvaluated = true;
+      } catch (err) {
+        updateDisplay(expression, err.message === 'DIV_ZERO' ? 'Không thể chia 0' : 'Lỗi');
+        expression = '';
+        justEvaluated = true;
+      }
+      return;
+    }
+
+    if (value) {
+      var isOperator = ['+', '−', '×', '÷', '%'].indexOf(value) !== -1;
+      if (justEvaluated && !isOperator) {
+        expression = '';
+      }
+      justEvaluated = false;
+      expression += value;
+      updateDisplay(expression, resultEl.textContent);
+    }
+  }
+
+  keypadEl.addEventListener('click', function (event) {
+    var btn = event.target.closest('button.nut');
+    if (!btn) {
+      return;
+    }
+    handleAction(btn.dataset.action || '', btn.dataset.value || '');
+  });
 })();
