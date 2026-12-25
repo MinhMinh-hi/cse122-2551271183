@@ -85,3 +85,19 @@ img {
   height: 180px;
   object-fit: cover;
 }
+
+.card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.12);
+}
+
+.navbar-brand:focus-visible,
+.nav-link:focus-visible,
+.card .btn-outline:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 2px;
+}
