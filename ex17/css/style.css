@@ -228,3 +228,14 @@ img {
     --shadow-form: 0 10px 26px rgba(0, 0, 0, 0.55);
   }
 }
+
+@media (prefers-color-scheme: dark) {
+  .truong input {
+    background-color: #0f172a;
+    color: var(--color-ink);
+  }
+
+  .truong input:focus-visible {
+    border-color: var(--color-orange);
+  }
+}
