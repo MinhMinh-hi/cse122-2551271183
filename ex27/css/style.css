@@ -242,3 +242,9 @@ details[open] .accordion-icon {
 .accordion-body {
   line-height: 1.6;
 }
+
+@media print {
+  .card {
+    break-inside: avoid;
+  }
+}
