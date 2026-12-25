@@ -52,5 +52,37 @@
     statusEl.textContent = 'Còn ' + remaining + ' việc chưa hoàn thành';
   }
 
+  formEl.addEventListener('submit', function (event) {
+    event.preventDefault();
+    var text = inputEl.value.trim();
+    if (!text) {
+      inputEl.focus();
+      return;
+    }
+    tasks.push({ id: Date.now(), text: text, done: false });
+    inputEl.value = '';
+    renderTasks();
+    inputEl.focus();
+  });
+
+  listEl.addEventListener('click', function (event) {
+    var row = event.target.closest('li.viec');
+    if (!row) {
+      return;
+    }
+    var id = Number(row.dataset.id);
+    if (event.target.closest('.nut-xoa')) {
+      tasks = tasks.filter(function (t) { return t.id !== id; });
+      renderTasks();
+      return;
+    }
+    if (event.target.closest('.o-kiem') || event.target.closest('.ten-viec')) {
+      tasks = tasks.map(function (t) {
+        return t.id === id ? { id: t.id, text: t.text, done: !t.done } : t;
+      });
+      renderTasks();
+    }
+  });
+
   renderTasks();
 })();
