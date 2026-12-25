@@ -244,3 +244,7 @@ img {
 #tong-quan .card {
   height: 100%;
 }
+
+.sidebar .nav-link {
+  border-radius: 6px;
+}
