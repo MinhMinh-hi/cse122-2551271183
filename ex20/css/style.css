@@ -335,3 +335,9 @@ main,
 .nhom-nut {
   justify-content: center;
 }
+
+@media print {
+  .nhom-nut {
+    display: none;
+  }
+}
