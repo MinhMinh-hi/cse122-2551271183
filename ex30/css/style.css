@@ -248,3 +248,7 @@ img {
 .sidebar .nav-link {
   border-radius: 6px;
 }
+
+#tong-quan .card-body p {
+  font-variant-numeric: tabular-nums;
+}
