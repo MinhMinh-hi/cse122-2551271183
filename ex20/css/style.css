@@ -267,3 +267,11 @@ img {
     font-size: 0.875rem;
   }
 }
+
+.site-header,
+main,
+.khung-anh,
+.nhom-nut {
+  max-width: 100%;
+  min-width: 0;
+}
