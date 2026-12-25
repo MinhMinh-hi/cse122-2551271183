@@ -155,3 +155,81 @@ img {
   outline: 3px solid var(--color-purple);
   outline-offset: 2px;
 }
+
+.thanh-nhap {
+  display: flex;
+  gap: 10px;
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--color-purple-soft);
+}
+
+.thanh-nhap input {
+  flex: 1;
+  min-width: 0;
+  padding: 10px 12px;
+  border: 1px solid #c4b5fd;
+  border-radius: 8px;
+  background-color: var(--color-card);
+  color: var(--color-ink);
+  font: inherit;
+}
+
+.nut-them {
+  padding: 10px 18px;
+  border: 0;
+  border-radius: 8px;
+  font: inherit;
+  font-weight: 600;
+}
+
+.nut-xoa {
+  padding: 5px 12px;
+  border: 0;
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.viec {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 20px;
+  cursor: pointer;
+}
+
+.o-kiem {
+  position: relative;
+  flex: 0 0 20px;
+  width: 20px;
+  height: 20px;
+  border: 2px solid #a78bfa;
+  border-radius: 6px;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.viec.done .o-kiem {
+  border-color: var(--color-purple);
+}
+
+.viec.done .o-kiem::after {
+  content: "";
+  position: absolute;
+  left: 5px;
+  top: 1px;
+  width: 6px;
+  height: 11px;
+  border: solid #FFFFFF;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
+.ten-viec {
+  flex: 1;
+  min-width: 0;
+  word-break: break-word;
+}
+
+.viec.done .ten-viec {
+  text-decoration: line-through;
+}
