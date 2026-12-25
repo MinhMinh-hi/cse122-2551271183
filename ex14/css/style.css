@@ -176,3 +176,11 @@ img {
     padding: 16px 12px 24px;
   }
 }
+
+.site-header,
+.main-content,
+.luoi-ky-quan,
+.the {
+  max-width: 100%;
+  min-width: 0;
+}
