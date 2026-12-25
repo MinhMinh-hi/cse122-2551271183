@@ -198,3 +198,12 @@ details[open] .accordion-icon {
     --shadow-soft: 0 4px 16px rgba(0, 0, 0, 0.45);
   }
 }
+
+@media (prefers-color-scheme: dark) {
+  .accordion-item,
+  .dialog {
+    background-color: var(--site-card);
+    border-color: var(--site-border);
+    color: var(--site-ink);
+  }
+}
