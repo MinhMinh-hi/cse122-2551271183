@@ -94,3 +94,33 @@ img {
 :focus-visible {
   outline: 3px solid var(--site-primary);
 }
+
+.site-title {
+  font-size: clamp(1.45rem, 3vw, 1.9rem);
+}
+
+.carousel-icon-prev,
+.carousel-icon-next {
+  display: inline-block;
+  font-size: 1.9rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.carousel-icon-prev::before {
+  content: "\2039";
+}
+
+.carousel-icon-next::before {
+  content: "\203A";
+}
+
+.site-footer {
+  padding: 18px 16px 0;
+  font-size: 13px;
+  text-align: center;
+}
+
+.site-footer p {
+  margin: 0;
+}
