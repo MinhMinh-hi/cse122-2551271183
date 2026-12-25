@@ -210,3 +210,7 @@ img {
   overflow: hidden;
   border-radius: var(--radius-panel);
 }
+
+.tab-pane {
+  line-height: 1.65;
+}
