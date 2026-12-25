@@ -85,3 +85,29 @@ img {
   flex-direction: row;
   align-items: center;
 }
+
+.club-card .form-control {
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.club-card .form-control:focus-visible {
+  border-color: var(--site-success);
+  box-shadow: 0 0 0 3px rgba(25, 135, 84, 0.18);
+  outline: none;
+}
+
+.club-card .btn-solid {
+  cursor: pointer;
+  transition: filter 0.15s ease;
+}
+
+.club-card .btn-solid:hover {
+  filter: brightness(0.95);
+}
+
+.club-card .btn-solid:focus-visible,
+.club-card .radio:focus-visible,
+.club-card .check:focus-visible {
+  outline: 3px solid var(--site-success);
+  outline-offset: 2px;
+}
