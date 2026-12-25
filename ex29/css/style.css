@@ -203,3 +203,8 @@ html {
     outline: 2px solid CanvasText;
   }
 }
+
+#bang-ket-qua .table th,
+#bang-ket-qua .table td {
+  vertical-align: middle;
+}
