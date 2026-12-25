@@ -271,3 +271,16 @@ img {
   max-width: 100%;
   min-width: 0;
 }
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-indigo-soft: #1e1b4b;
+    --color-page: #0f172a;
+    --color-card: #1e293b;
+    --color-ink: #f1f5f9;
+    --color-muted: #cbd5e1;
+    --color-border: #334155;
+    --shadow-plan: 0 10px 26px rgba(0, 0, 0, 0.5);
+    --shadow-hot: 0 18px 34px rgba(79, 70, 229, 0.4);
+  }
+}
