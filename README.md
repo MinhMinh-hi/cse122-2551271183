@@ -35,3 +35,4 @@ Mỗi bài tập nằm trong thư mục `exXX/` với cấu trúc chuẩn (`inde
 | `ex23` | Thư viện ảnh nghệ thuật với hiệu ứng Hover Zoom | [Xem demo](docs/demos/ex23.png) |
 | `ex24` | Bảng giá dịch vụ 3 gói chuyên nghiệp (Pricing Table) | [Xem demo](docs/demos/ex24.png) |
 | `ex25` | Trang du lịch với Navbar & Grid | [Xem demo](docs/demos/ex25.png) |
+| `ex26` | Form đăng ký CLB Lập trình Web với Bootstrap | [Xem demo](docs/demos/ex26.png) |
