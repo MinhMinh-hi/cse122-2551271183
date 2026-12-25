@@ -145,3 +145,31 @@ img {
   outline: 3px solid var(--color-orange);
   outline-offset: 2px;
 }
+
+.truong label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+.truong input {
+  width: 100%;
+  padding: 10px 12px;
+  color: var(--color-ink);
+  font: inherit;
+}
+
+.tb {
+  min-height: 20px;
+  margin-top: 4px;
+  font-size: 13.5px;
+}
+
+.nut-dang-ky {
+  width: 100%;
+  padding: 12px;
+  border: 0;
+  font: inherit;
+  font-size: 1rem;
+  font-weight: 700;
+}
