@@ -115,3 +115,107 @@ img {
   background-color: var(--color-accent);
   color: var(--color-card);
 }
+
+.anh-mau {
+  display: block;
+  width: 260px;
+  max-width: 100%;
+  border-radius: 6px;
+  transition: filter 0.4s ease, transform 0.4s ease, opacity 0.4s ease;
+}
+
+.special-text {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.5rem, 4vw, 2.1rem);
+  font-style: italic;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  background-image: linear-gradient(90deg, #b8860b, #ffd700, #fff3b0, #ffd700, #b8860b);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+}
+
+.nut-hieu-ung {
+  padding: 8px 14px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-btn);
+  background-color: var(--color-card);
+  color: var(--color-ink);
+  font: inherit;
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+.nut-hieu-ung.is-active {
+  border-color: var(--color-accent);
+  color: #FFFFFF;
+}
+
+.effect-status {
+  margin: 14px 0 0;
+  text-align: center;
+  font-size: 0.92rem;
+}
+
+.hieu-ung-gray {
+  filter: grayscale(1);
+}
+
+.hieu-ung-xray {
+  filter: invert(1) grayscale(1) contrast(1.35);
+}
+
+.hieu-ung-invert {
+  filter: invert(1);
+}
+
+.hieu-ung-flip-h {
+  transform: scaleX(-1);
+}
+
+.hieu-ung-flip-v {
+  transform: scaleY(-1);
+}
+
+.hieu-ung-glow {
+  filter: drop-shadow(0 0 10px rgba(255, 215, 0, 0.95)) drop-shadow(0 0 24px rgba(255, 215, 0, 0.75));
+}
+
+.hieu-ung-shadow {
+  filter: drop-shadow(6px 6px 6px rgba(0, 0, 0, 0.55));
+}
+
+.hieu-ung-bold-shadow {
+  filter: drop-shadow(10px 10px 0 rgba(0, 0, 0, 0.85));
+}
+
+.hieu-ung-drop-shadow {
+  filter: drop-shadow(0 14px 16px rgba(0, 0, 0, 0.6));
+}
+
+.hieu-ung-blur {
+  filter: blur(4px);
+}
+
+.hieu-ung-wave {
+  filter: url(#song);
+}
+
+.hieu-ung-mask {
+  -webkit-mask-image: radial-gradient(circle at center, #000000 55%, transparent 72%);
+  mask-image: radial-gradient(circle at center, #000000 55%, transparent 72%);
+}
+
+.hieu-ung-alpha {
+  opacity: 0.4;
+}
+
+.svg-filter {
+  position: absolute;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+}
