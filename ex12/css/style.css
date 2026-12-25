@@ -233,3 +233,19 @@ img {
 .btn-print:active {
   transform: translateY(1px);
 }
+
+:focus-visible {
+  outline: 3px solid var(--color-blue);
+  outline-offset: 2px;
+}
+
+.site-footer {
+  padding: 14px 16px 22px;
+  text-align: center;
+  color: var(--color-muted);
+  font-size: 13px;
+}
+
+.site-footer p {
+  margin: 0;
+}
