@@ -259,3 +259,21 @@ img {
     padding: 16px 12px 24px;
   }
 }
+
+@media (max-width: 480px) {
+  .to-lich {
+    padding: 16px 14px;
+  }
+
+  .to-lich .ngay {
+    font-size: 44px;
+  }
+
+  .field input {
+    width: 68px;
+  }
+
+  .btn-print {
+    width: 100%;
+  }
+}
