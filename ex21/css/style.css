@@ -332,3 +332,7 @@ img {
   flex-shrink: 0;
   border-radius: 6px;
 }
+
+.lesson-topics li {
+  line-height: 1.65;
+}
