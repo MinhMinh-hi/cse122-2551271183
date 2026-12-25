@@ -331,3 +331,9 @@ img {
     display: none;
   }
 }
+
+@media (forced-colors: active) {
+  :focus-visible {
+    outline: 2px solid CanvasText;
+  }
+}
