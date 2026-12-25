@@ -219,3 +219,18 @@ img {
   height: 0;
   overflow: hidden;
 }
+
+:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+.site-footer {
+  padding: 14px 16px 22px;
+  text-align: center;
+  font-size: 13px;
+}
+
+.site-footer p {
+  margin: 0;
+}
