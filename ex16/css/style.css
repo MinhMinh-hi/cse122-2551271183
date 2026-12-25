@@ -336,3 +336,9 @@ img {
   background-color: var(--color-purple);
   color: #ffffff;
 }
+
+@media (forced-colors: active) {
+  :focus-visible {
+    outline: 2px solid CanvasText;
+  }
+}
