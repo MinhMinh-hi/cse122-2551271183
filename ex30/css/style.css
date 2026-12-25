@@ -123,3 +123,31 @@ img {
   outline: 3px solid var(--site-primary);
   outline-offset: 2px;
 }
+
+.site-title {
+  font-size: clamp(1.3rem, 2.8vw, 1.7rem);
+}
+
+.card-body h3 {
+  margin: 4px 0 12px;
+}
+
+.progress {
+  border-radius: 999px;
+  background-color: #e2e8f0;
+}
+
+.progress-bar {
+  border-radius: 999px;
+}
+
+.site-footer {
+  padding: 14px 16px;
+  border-top: 1px solid var(--site-border);
+  font-size: 13px;
+  text-align: center;
+}
+
+.site-footer p {
+  margin: 0;
+}
