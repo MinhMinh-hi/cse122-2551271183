@@ -249,3 +249,8 @@ body.toi .cong-gat {
     scroll-behavior: auto !important;
   }
 }
+
+::selection {
+  background-color: var(--nhan);
+  color: #ffffff;
+}
