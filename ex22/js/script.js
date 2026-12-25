@@ -9,5 +9,14 @@
     return;
   }
 
-  window.__ex22StorageKey = STORAGE_KEY;
+  function applyTheme(isDark) {
+    document.body.classList.toggle('toi', isDark);
+    document.documentElement.classList.toggle('force-light', !isDark);
+    toggleBtn.setAttribute('aria-checked', isDark ? 'true' : 'false');
+    statusEl.textContent = isDark
+      ? 'Đây là giao diện ở chế độ TỐI (đang bật).'
+      : 'Đây là giao diện ở chế độ SÁNG (đang bật).';
+  }
+
+  applyTheme(document.body.classList.contains('toi'));
 })();
