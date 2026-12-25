@@ -223,3 +223,9 @@ details[open] .accordion-icon {
   background-color: var(--site-danger);
   color: #ffffff;
 }
+
+@media (forced-colors: active) {
+  :focus-visible {
+    outline: 2px solid CanvasText;
+  }
+}
