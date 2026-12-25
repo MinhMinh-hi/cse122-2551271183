@@ -39,3 +39,4 @@ Mỗi bài tập nằm trong thư mục `exXX/` với cấu trúc chuẩn (`inde
 | `ex27` | Trang sản phẩm du lịch với Card, Modal & Accordion | [Xem demo](docs/demos/ex27.png) |
 | `ex28` | Trình chiếu ảnh Carousel & Tabs | [Xem demo](docs/demos/ex28.png) |
 | `ex29` | Bảng dữ liệu sinh viên & Phân trang | [Xem demo](docs/demos/ex29.png) |
+| `ex30` | Bảng điều khiển quản trị Admin Dashboard | [Xem demo](docs/demos/ex30.png) |
