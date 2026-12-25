@@ -225,3 +225,8 @@ html {
     break-inside: avoid;
   }
 }
+
+body {
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
