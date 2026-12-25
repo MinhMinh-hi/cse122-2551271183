@@ -327,3 +327,8 @@ img {
     outline: 2px solid CanvasText;
   }
 }
+
+.banner-logo {
+  flex-shrink: 0;
+  border-radius: 6px;
+}
