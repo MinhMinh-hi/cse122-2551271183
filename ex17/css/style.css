@@ -188,3 +188,13 @@ img {
 .site-footer p {
   margin: 0;
 }
+
+@media (max-width: 480px) {
+  .main-content {
+    padding: 16px 12px 24px;
+  }
+
+  .the-dk {
+    padding: 18px;
+  }
+}
