@@ -172,3 +172,17 @@ img {
 .site-footer p {
   margin: 0;
 }
+
+@media (max-width: 480px) {
+  .main-content {
+    padding: 16px 12px 24px;
+  }
+
+  .ban-phim {
+    gap: 8px;
+  }
+
+  .nut {
+    min-height: 48px;
+  }
+}
