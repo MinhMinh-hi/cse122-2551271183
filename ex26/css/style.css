@@ -154,3 +154,13 @@ img {
     transform: translateY(1px);
   }
 }
+
+@media (max-width: 390px) {
+  .club-card .form-control {
+    font-size: 0.95rem;
+  }
+
+  .club-card .btn-solid {
+    width: 100%;
+  }
+}
