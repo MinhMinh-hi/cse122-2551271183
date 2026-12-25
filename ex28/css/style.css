@@ -205,3 +205,8 @@ img {
     outline: 2px solid CanvasText;
   }
 }
+
+.tour-container .carousel {
+  overflow: hidden;
+  border-radius: var(--radius-panel);
+}
