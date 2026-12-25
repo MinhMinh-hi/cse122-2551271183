@@ -115,3 +115,19 @@ img {
   margin-bottom: 0;
   line-height: 1.55;
 }
+
+html {
+  scroll-behavior: smooth;
+}
+
+.card {
+  overflow: hidden;
+}
+
+.card-img-top {
+  transition: transform 0.3s ease;
+}
+
+.card:hover .card-img-top {
+  transform: scale(1.05);
+}
