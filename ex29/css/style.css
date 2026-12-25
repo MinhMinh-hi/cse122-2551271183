@@ -106,3 +106,17 @@ img {
 #bang-ket-qua .table tbody tr {
   transition: background-color 0.15s ease;
 }
+
+.site-title {
+  font-size: clamp(1.45rem, 3vw, 1.85rem);
+}
+
+.site-footer {
+  padding: 4px 16px 22px;
+  font-size: 13px;
+  text-align: center;
+}
+
+.site-footer p {
+  margin: 0;
+}
