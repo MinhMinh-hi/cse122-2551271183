@@ -3,8 +3,15 @@
 (function () {
   var topLink = document.querySelector('.footer-nav a[href="#top"]');
   var cards = document.querySelectorAll('.luoi-ky-quan .the');
-  if (!topLink && !cards.length) {
-    return;
+
+  if (topLink) {
+    topLink.addEventListener('click', function (event) {
+      event.preventDefault();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
   }
-  window.__ex14Cards = cards.length;
+
+  cards.forEach(function (card) {
+    card.setAttribute('tabindex', '0');
+  });
 })();
