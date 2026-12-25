@@ -178,3 +178,8 @@ body.toi .cong-gat {
 .site-footer p {
   margin: 0;
 }
+
+:focus-visible {
+  outline: 3px solid var(--nhan);
+  outline-offset: 2px;
+}
