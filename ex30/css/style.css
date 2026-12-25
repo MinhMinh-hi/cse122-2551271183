@@ -252,3 +252,9 @@ img {
 #tong-quan .card-body p {
   font-variant-numeric: tabular-nums;
 }
+
+@media print {
+  .sidebar {
+    display: none;
+  }
+}
