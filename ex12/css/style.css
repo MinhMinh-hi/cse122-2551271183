@@ -297,3 +297,15 @@ img {
     --shadow-panel: 0 10px 24px rgba(0, 0, 0, 0.55);
   }
 }
+
+@media (prefers-color-scheme: dark) {
+  .field input {
+    border-color: #475569;
+    background-color: #0f172a;
+    color: var(--color-ink);
+  }
+
+  .to-lich {
+    border-color: var(--color-border);
+  }
+}
