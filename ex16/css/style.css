@@ -308,3 +308,15 @@ img {
     --shadow-app: 0 14px 34px rgba(0, 0, 0, 0.55);
   }
 }
+
+@media (prefers-color-scheme: dark) {
+  .thanh-nhap input {
+    background-color: #0f172a;
+    border-color: #475569;
+    color: var(--color-ink);
+  }
+
+  .viec {
+    border-bottom-color: #334155;
+  }
+}
