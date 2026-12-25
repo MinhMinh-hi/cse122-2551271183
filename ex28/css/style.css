@@ -70,6 +70,11 @@ img {
   color: var(--site-muted);
 }
 
+.carousel-item img {
+  height: 360px;
+  object-fit: cover;
+}
+
 :focus-visible {
   outline: 3px solid var(--site-primary);
 }
