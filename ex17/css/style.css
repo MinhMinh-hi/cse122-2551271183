@@ -197,4 +197,13 @@ img {
   .the-dk {
     padding: 18px;
   }
+
+  .site-header {
+    padding: 18px 12px 8px;
+  }
+
+  .tb,
+  .ket-qua-form {
+    overflow-wrap: anywhere;
+  }
 }
