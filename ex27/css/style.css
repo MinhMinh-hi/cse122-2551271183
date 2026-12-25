@@ -170,3 +170,13 @@ details[open] .accordion-icon {
     max-width: 460px;
   }
 }
+
+@media (max-width: 480px) {
+  .card-img-top {
+    height: 160px;
+  }
+
+  .accordion-header {
+    font-size: 0.95rem;
+  }
+}
