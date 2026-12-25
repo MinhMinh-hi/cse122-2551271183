@@ -170,3 +170,15 @@ img {
   max-width: 100%;
   min-width: 0;
 }
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --site-ink: #f1f5f9;
+    --site-muted: #cbd5e1;
+    --site-card: #1e293b;
+    --site-border: #334155;
+    --site-input-bg: #0f172a;
+    --site-input-border: #475569;
+    --shadow-card: 0 8px 22px rgba(0, 0, 0, 0.5);
+  }
+}
