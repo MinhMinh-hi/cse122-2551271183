@@ -253,3 +253,24 @@ img {
     justify-content: center;
   }
 }
+
+@media (max-width: 640px) {
+  .page-layout {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "banner"
+      "menu"
+      "main"
+      "qc"
+      "footer";
+  }
+
+  .banner {
+    padding: 10px 14px;
+    gap: 10px;
+  }
+
+  .main-content {
+    padding: 16px 14px;
+  }
+}
