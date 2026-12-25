@@ -219,3 +219,9 @@ html {
 .navbar .nav-link {
   border-radius: 6px;
 }
+
+@media print {
+  .card {
+    break-inside: avoid;
+  }
+}
