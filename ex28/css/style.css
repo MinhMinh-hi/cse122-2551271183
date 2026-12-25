@@ -230,3 +230,7 @@ body {
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
 }
+
+[id] {
+  scroll-margin-top: 24px;
+}
