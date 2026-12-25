@@ -158,3 +158,17 @@ html {
   max-width: 100%;
   min-width: 0;
 }
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --hero-from: #0c4a6e;
+    --hero-to: #1e293b;
+    --hero-border: #334155;
+    --page-bg: #0f172a;
+    --card-bg: #1e293b;
+    --card-border: #334155;
+    --ink: #f1f5f9;
+    --muted: #cbd5e1;
+    --shadow-soft: 0 4px 16px rgba(0, 0, 0, 0.45);
+  }
+}
