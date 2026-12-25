@@ -73,6 +73,22 @@ img {
 .carousel-item img {
   height: 360px;
   object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.tour-container .carousel-item:hover img {
+  transform: scale(1.03);
+}
+
+.tour-container .nav-link {
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.tour-container .btn-icon:focus-visible,
+.tour-container .nav-link:focus-visible,
+.carousel-indicators button:focus-visible {
+  outline: 3px solid var(--site-primary);
+  outline-offset: 2px;
 }
 
 :focus-visible {
