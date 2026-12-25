@@ -261,3 +261,14 @@ img {
     --shadow-card: 0 8px 22px rgba(0, 0, 0, 0.5);
   }
 }
+
+@media (prefers-color-scheme: dark) {
+  .clock-note code {
+    background-color: #334155;
+    color: #f8fafc;
+  }
+
+  .clock-note h2 {
+    color: #93c5fd;
+  }
+}
