@@ -227,3 +227,14 @@ body.toi .cong-gat {
     --shadow-card: 0 6px 18px rgba(0, 0, 0, 0.45);
   }
 }
+
+@media (prefers-color-scheme: dark) {
+  .theme-card code {
+    background-color: #334155;
+    color: #f8fafc;
+  }
+
+  .cong-gat {
+    border: 1px solid #475569;
+  }
+}
