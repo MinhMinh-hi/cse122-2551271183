@@ -235,3 +235,21 @@ img {
     transform: none;
   }
 }
+
+@media (max-width: 480px) {
+  .site-header {
+    padding: 20px 14px 8px;
+  }
+
+  .main-content {
+    padding: 10px 14px 28px;
+  }
+
+  .plan {
+    padding: 22px 18px;
+  }
+
+  .plan-price {
+    font-size: 1.75rem;
+  }
+}
