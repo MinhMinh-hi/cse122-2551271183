@@ -212,3 +212,13 @@ img {
     --shadow-case: 0 20px 50px rgba(0, 0, 0, 0.75);
   }
 }
+
+@media (prefers-color-scheme: dark) {
+  .may-tinh {
+    border: 1px solid #334155;
+  }
+
+  .site-footer {
+    color: var(--color-muted);
+  }
+}
