@@ -164,3 +164,9 @@ img {
     width: 100%;
   }
 }
+
+.club-card,
+.form-field {
+  max-width: 100%;
+  min-width: 0;
+}
