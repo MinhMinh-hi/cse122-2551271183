@@ -330,3 +330,10 @@ img {
 .plan-price {
   font-variant-numeric: tabular-nums;
 }
+
+@media print {
+  .plan {
+    break-inside: avoid;
+    box-shadow: none;
+  }
+}
