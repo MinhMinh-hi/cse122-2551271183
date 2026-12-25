@@ -210,3 +210,8 @@ html {
 .card {
   height: 100%;
 }
+
+.card-body .btn-outline {
+  margin-top: auto;
+  align-self: flex-start;
+}
