@@ -130,3 +130,28 @@ img {
 .site-footer {
   color: var(--color-muted);
 }
+
+.nut-them,
+.nut-xoa {
+  cursor: pointer;
+  transition: filter 0.15s ease, background-color 0.15s ease, color 0.15s ease;
+}
+
+.nut-them:hover,
+.nut-xoa:hover {
+  filter: brightness(0.95);
+}
+
+.viec {
+  transition: background-color 0.15s ease;
+}
+
+.viec:hover {
+  background-color: var(--color-purple-soft);
+}
+
+.nut-them:focus-visible,
+.nut-xoa:focus-visible {
+  outline: 3px solid var(--color-purple);
+  outline-offset: 2px;
+}
