@@ -105,6 +105,21 @@ img {
 .nut {
   border-radius: var(--radius-key);
   color: var(--color-white);
+  cursor: pointer;
+  transition: filter 0.15s ease, transform 0.15s ease;
+}
+
+.nut:hover {
+  filter: brightness(1.15);
+}
+
+.nut:active {
+  transform: scale(0.97);
+}
+
+.nut:focus-visible {
+  outline: 3px solid var(--color-screen-ink);
+  outline-offset: 2px;
 }
 
 .nut-so {
