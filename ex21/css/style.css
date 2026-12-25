@@ -340,3 +340,9 @@ img {
 .ads img {
   border-radius: 6px;
 }
+
+@media print {
+  .ads {
+    display: none;
+  }
+}
