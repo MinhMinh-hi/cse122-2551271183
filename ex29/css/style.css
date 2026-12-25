@@ -129,4 +129,15 @@ html {
   #bang-ket-qua .card-body {
     padding: 20px 16px !important;
   }
+
+  .pagination .page-link {
+    padding: 6px 10px;
+    font-size: 0.875rem;
+  }
+}
+
+@media (max-width: 768px) {
+  #bang-ket-qua .table-responsive {
+    -webkit-overflow-scrolling: touch;
+  }
 }
