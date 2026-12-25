@@ -60,4 +60,9 @@
       'Đăng ký thành công! Sinh viên ' + hoTen + ' (' + maSv + ', lớp ' + classEl.value + ') — Kỹ năng: ' + getSelectedSkill() + goalNote + '.'
     );
   });
+
+  formEl.addEventListener('reset', function () {
+    resultEl.classList.add('d-none');
+    resultEl.textContent = '';
+  });
 })();
