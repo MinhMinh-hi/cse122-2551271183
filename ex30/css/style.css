@@ -151,3 +151,15 @@ img {
 .site-footer p {
   margin: 0;
 }
+
+@media (max-width: 768px) {
+  .sidebar {
+    flex-basis: 100%;
+    width: 100%;
+  }
+
+  .sidebar .nav {
+    flex-direction: row !important;
+    flex-wrap: wrap;
+  }
+}
