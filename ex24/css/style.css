@@ -322,3 +322,7 @@ img {
   display: flex;
   flex-direction: column;
 }
+
+.plan-features {
+  flex: 1;
+}
