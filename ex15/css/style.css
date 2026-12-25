@@ -185,4 +185,13 @@ img {
   .nut {
     min-height: 48px;
   }
+
+  .ket-qua {
+    font-size: 28px;
+    overflow-wrap: anywhere;
+  }
+
+  .phep-tinh {
+    overflow-wrap: anywhere;
+  }
 }
