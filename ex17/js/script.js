@@ -55,5 +55,36 @@
     return setFieldState(fields.confirm, true, 'Mật khẩu khớp.');
   }
 
-  window.__ex17Validators = { validateName: validateName, validateEmail: validateEmail, validatePass: validatePass, validateConfirm: validateConfirm };
+  fields.name.input.addEventListener('blur', validateName);
+  fields.email.input.addEventListener('blur', validateEmail);
+  fields.pass.input.addEventListener('input', function () {
+    validatePass();
+    if (fields.confirm.input.value) {
+      validateConfirm();
+    }
+  });
+  fields.confirm.input.addEventListener('input', validateConfirm);
+
+  formEl.addEventListener('submit', function (event) {
+    event.preventDefault();
+    var okName = validateName();
+    var okEmail = validateEmail();
+    var okPass = validatePass();
+    var okConfirm = validateConfirm();
+
+    if (!okName) { fields.name.input.focus(); return; }
+    if (!okEmail) { fields.email.input.focus(); return; }
+    if (!okPass) { fields.pass.input.focus(); return; }
+    if (!okConfirm) { fields.confirm.input.focus(); return; }
+
+    var summary = formEl.querySelector('.ket-qua-form');
+    if (!summary) {
+      summary = document.createElement('p');
+      summary.className = 'ket-qua-form tb dung';
+      summary.setAttribute('role', 'status');
+      summary.setAttribute('aria-live', 'polite');
+      formEl.appendChild(summary);
+    }
+    summary.textContent = 'Đăng ký thành công cho ' + fields.name.input.value.trim() + ' (' + fields.email.input.value.trim() + ')!';
+  });
 })();
