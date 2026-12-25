@@ -145,3 +145,17 @@ details[open] .accordion-icon {
 .site-footer p {
   margin: 0;
 }
+
+.dialog .btn-solid {
+  cursor: pointer;
+  transition: filter 0.15s ease;
+}
+
+.dialog .btn-solid:hover {
+  filter: brightness(0.95);
+}
+
+.card .btn-solid:active,
+.dialog .btn-solid:active {
+  transform: translateY(1px);
+}
