@@ -263,3 +263,11 @@ img {
     padding: 10px 14px;
   }
 }
+
+.site-header,
+.main-content,
+.pricing,
+.plan {
+  max-width: 100%;
+  min-width: 0;
+}
