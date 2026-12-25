@@ -27,3 +27,4 @@ Mỗi bài tập nằm trong thư mục `exXX/` với cấu trúc chuẩn (`inde
 | `ex13` | Đồng hồ số điện tử thời gian thực | [Xem demo](docs/demos/ex13.png) |
 | `ex14` | Trang chuyên đề 6 Kỳ quan thiên nhiên Việt Nam | [Xem demo](docs/demos/ex14.png) |
 | `ex15` | Ứng dụng Máy tính bỏ túi (Calculator) | [Xem demo](docs/demos/ex15.png) |
+| `ex16` | Ứng dụng Quản lý việc cần làm (To-do List) | [Xem demo](docs/demos/ex16.png) |
