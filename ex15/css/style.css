@@ -233,3 +233,8 @@ img {
     scroll-behavior: auto !important;
   }
 }
+
+::selection {
+  background-color: var(--color-key-op);
+  color: #ffffff;
+}
