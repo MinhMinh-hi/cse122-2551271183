@@ -225,3 +225,20 @@ img {
     padding: 26px 12px;
   }
 }
+
+@media (max-width: 480px) {
+  .clock-frame {
+    gap: 3px;
+    padding: 18px 8px;
+  }
+
+  .clock-greeting {
+    margin-top: 20px;
+    padding: 16px 12px;
+  }
+
+  .clock-note {
+    margin-top: 20px;
+    padding: 14px 16px;
+  }
+}
