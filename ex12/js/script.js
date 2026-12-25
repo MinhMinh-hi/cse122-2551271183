@@ -22,8 +22,49 @@
     return;
   }
 
-  window.__ex12State = {
-    days: DAYS_VI,
-    ready: true
-  };
+  function getGreetingByHour(hour) {
+    if (hour >= 5 && hour < 12) {
+      return 'Chào buổi sáng!';
+    }
+    if (hour >= 12 && hour < 18) {
+      return 'Chào buổi chiều!';
+    }
+    return 'Chào buổi tối!';
+  }
+
+  function isValidDate(day, month, year) {
+    if (!Number.isInteger(day) || !Number.isInteger(month) || !Number.isInteger(year)) {
+      return false;
+    }
+    if (year < 1 || year > 9999 || month < 1 || month > 12 || day < 1 || day > 31) {
+      return false;
+    }
+    var d = new Date(year, month - 1, day);
+    d.setFullYear(year);
+    return d.getFullYear() === year && d.getMonth() === month - 1 && d.getDate() === day;
+  }
+
+  function renderCalendar(day, month, year) {
+    var d = new Date(year, month - 1, day);
+    d.setFullYear(year);
+    var dayName = DAYS_VI[d.getDay()];
+
+    var yearNode = resultEl.querySelector('.nam');
+    var monthNode = resultEl.querySelector('.thang');
+    var dayNode = resultEl.querySelector('.ngay');
+    var dowNode = resultEl.querySelector('.thu');
+
+    if (yearNode) yearNode.textContent = String(year);
+    if (monthNode) monthNode.textContent = 'Tháng ' + month;
+    if (dayNode) dayNode.textContent = String(day);
+    if (dowNode) dowNode.textContent = dayName;
+
+    greetingEl.textContent = getGreetingByHour(new Date().getHours());
+  }
+
+  var now = new Date();
+  dayInput.value = String(now.getDate());
+  monthInput.value = String(now.getMonth() + 1);
+  yearInput.value = String(now.getFullYear());
+  renderCalendar(now.getDate(), now.getMonth() + 1, now.getFullYear());
 })();
