@@ -240,3 +240,7 @@ img {
     outline: 2px solid CanvasText;
   }
 }
+
+#tong-quan .card {
+  height: 100%;
+}
