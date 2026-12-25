@@ -78,6 +78,14 @@ img {
   box-shadow: var(--shadow-tile);
 }
 
+.o-anh img {
+  transition: transform 0.35s ease;
+}
+
+.o-anh:hover img {
+  transform: scale(1.08);
+}
+
 .lop-phu {
   color: var(--color-caption);
 }
