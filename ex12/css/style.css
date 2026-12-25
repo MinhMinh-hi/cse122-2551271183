@@ -249,3 +249,13 @@ img {
 .site-footer p {
   margin: 0;
 }
+
+@media (max-width: 768px) {
+  .site-header {
+    padding-top: 18px;
+  }
+
+  .main-content {
+    padding: 16px 12px 24px;
+  }
+}
