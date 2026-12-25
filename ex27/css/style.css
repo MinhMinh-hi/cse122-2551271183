@@ -229,3 +229,7 @@ details[open] .accordion-icon {
     outline: 2px solid CanvasText;
   }
 }
+
+.card {
+  height: 100%;
+}
