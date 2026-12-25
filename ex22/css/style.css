@@ -209,3 +209,11 @@ body.toi .cong-gat {
     word-break: break-word;
   }
 }
+
+.thanh-dau,
+.thanh-dau-inner,
+.main-content,
+.theme-card {
+  max-width: 100%;
+  min-width: 0;
+}
