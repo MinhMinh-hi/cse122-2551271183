@@ -141,3 +141,13 @@ html {
     -webkit-overflow-scrolling: touch;
   }
 }
+
+@media (max-width: 390px) {
+  #bang-ket-qua .table {
+    font-size: 0.875rem;
+  }
+
+  .pagination {
+    justify-content: center;
+  }
+}
