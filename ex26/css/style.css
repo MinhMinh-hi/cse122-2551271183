@@ -144,3 +144,13 @@ img {
     padding: 20px 16px !important;
   }
 }
+
+@media (max-width: 768px) {
+  .club-card {
+    max-width: 100%;
+  }
+
+  .club-card .btn-solid:active {
+    transform: translateY(1px);
+  }
+}
