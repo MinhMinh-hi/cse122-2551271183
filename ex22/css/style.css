@@ -183,3 +183,18 @@ body.toi .cong-gat {
   outline: 3px solid var(--nhan);
   outline-offset: 2px;
 }
+
+@media (max-width: 600px) {
+  .thanh-dau-inner {
+    padding: 16px 14px;
+    gap: 12px;
+  }
+
+  .main-content {
+    padding: 12px 14px 20px;
+  }
+
+  .theme-card {
+    padding: 16px;
+  }
+}
