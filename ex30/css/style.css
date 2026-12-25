@@ -163,3 +163,18 @@ img {
     flex-wrap: wrap;
   }
 }
+
+@media (max-width: 480px) {
+  .sidebar {
+    padding: 14px 12px !important;
+  }
+
+  .sidebar .nav-link {
+    padding: 6px 10px;
+    font-size: 0.875rem;
+  }
+
+  #tong-quan {
+    padding: 16px 12px !important;
+  }
+}
