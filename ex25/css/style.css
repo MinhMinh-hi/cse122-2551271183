@@ -151,3 +151,10 @@ html {
     font-size: 1.5rem;
   }
 }
+
+.navbar,
+.hero-banner,
+.card {
+  max-width: 100%;
+  min-width: 0;
+}
