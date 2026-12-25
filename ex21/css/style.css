@@ -283,3 +283,13 @@ img {
   max-width: 100%;
   min-width: 0;
 }
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-page: #0f172a;
+    --color-ink: #f1f5f9;
+    --color-muted: #cbd5e1;
+    --color-border: #334155;
+    --shadow-box: 0 2px 10px rgba(0, 0, 0, 0.45);
+  }
+}
