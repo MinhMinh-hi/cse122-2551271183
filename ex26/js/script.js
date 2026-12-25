@@ -27,5 +27,37 @@
     resultEl.textContent = message;
   }
 
-  window.__ex26Helpers = { getSelectedSkill: getSelectedSkill, showAlert: showAlert, emailRe: EMAIL_RE };
+  formEl.addEventListener('submit', function (event) {
+    event.preventDefault();
+    var hoTen = nameEl.value.trim();
+    var maSv = idEl.value.trim();
+    var email = emailEl.value.trim();
+
+    if (!hoTen) {
+      showAlert(true, 'Vui lòng nhập họ và tên.');
+      nameEl.focus();
+      return;
+    }
+    if (!maSv) {
+      showAlert(true, 'Vui lòng nhập mã sinh viên.');
+      idEl.focus();
+      return;
+    }
+    if (!EMAIL_RE.test(email)) {
+      showAlert(true, 'Vui lòng nhập địa chỉ email hợp lệ.');
+      emailEl.focus();
+      return;
+    }
+    if (!agreeEl.checked) {
+      showAlert(true, 'Vui lòng xác nhận cam kết tham gia sinh hoạt CLB.');
+      agreeEl.focus();
+      return;
+    }
+
+    var goalNote = goalEl && goalEl.value.trim() ? ' — Mục tiêu: ' + goalEl.value.trim() : '';
+    showAlert(
+      false,
+      'Đăng ký thành công! Sinh viên ' + hoTen + ' (' + maSv + ', lớp ' + classEl.value + ') — Kỹ năng: ' + getSelectedSkill() + goalNote + '.'
+    );
+  });
 })();
