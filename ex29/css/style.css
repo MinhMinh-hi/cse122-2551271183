@@ -208,3 +208,7 @@ html {
 #bang-ket-qua .table td {
   vertical-align: middle;
 }
+
+#bang-ket-qua .table thead th {
+  white-space: nowrap;
+}
