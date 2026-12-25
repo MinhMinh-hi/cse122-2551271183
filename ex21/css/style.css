@@ -336,3 +336,7 @@ img {
 .lesson-topics li {
   line-height: 1.65;
 }
+
+.ads img {
+  border-radius: 6px;
+}
