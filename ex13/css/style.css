@@ -210,3 +210,18 @@ img {
 .site-footer p {
   margin: 0;
 }
+
+@media (max-width: 768px) {
+  .site-header {
+    padding-top: 18px;
+  }
+
+  .main-content {
+    padding: 16px 12px 24px;
+  }
+
+  .clock-frame {
+    gap: 5px;
+    padding: 26px 12px;
+  }
+}
