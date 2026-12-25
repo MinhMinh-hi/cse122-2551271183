@@ -173,3 +173,18 @@ img {
   font-size: 1rem;
   font-weight: 700;
 }
+
+:focus-visible {
+  outline: 3px solid var(--color-orange);
+  outline-offset: 2px;
+}
+
+.site-footer {
+  padding: 14px 16px 22px;
+  text-align: center;
+  font-size: 13px;
+}
+
+.site-footer p {
+  margin: 0;
+}
