@@ -180,3 +180,10 @@ details[open] .accordion-icon {
     font-size: 0.95rem;
   }
 }
+
+.card,
+.accordion,
+.dialog {
+  max-width: 100%;
+  min-width: 0;
+}
