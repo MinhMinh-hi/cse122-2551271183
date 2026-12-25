@@ -62,6 +62,21 @@
     greetingEl.textContent = getGreetingByHour(new Date().getHours());
   }
 
+  formEl.addEventListener('submit', function (event) {
+    event.preventDefault();
+    var day = parseInt(dayInput.value, 10);
+    var month = parseInt(monthInput.value, 10);
+    var year = parseInt(yearInput.value, 10);
+
+    if (!isValidDate(day, month, year)) {
+      greetingEl.textContent = 'Ngày tháng năm không hợp lệ! Vui lòng kiểm tra lại.';
+      dayInput.focus();
+      return;
+    }
+
+    renderCalendar(day, month, year);
+  });
+
   var now = new Date();
   dayInput.value = String(now.getDate());
   monthInput.value = String(now.getMonth() + 1);
