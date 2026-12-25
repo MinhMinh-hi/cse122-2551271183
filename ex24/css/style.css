@@ -326,3 +326,7 @@ img {
 .plan-features {
   flex: 1;
 }
+
+.plan-price {
+  font-variant-numeric: tabular-nums;
+}
