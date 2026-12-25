@@ -28,3 +28,4 @@ Mỗi bài tập nằm trong thư mục `exXX/` với cấu trúc chuẩn (`inde
 | `ex14` | Trang chuyên đề 6 Kỳ quan thiên nhiên Việt Nam | [Xem demo](docs/demos/ex14.png) |
 | `ex15` | Ứng dụng Máy tính bỏ túi (Calculator) | [Xem demo](docs/demos/ex15.png) |
 | `ex16` | Ứng dụng Quản lý việc cần làm (To-do List) | [Xem demo](docs/demos/ex16.png) |
+| `ex17` | Kiểm tra dữ liệu biểu mẫu (Form Validation) | [Xem demo](docs/demos/ex17.png) |
