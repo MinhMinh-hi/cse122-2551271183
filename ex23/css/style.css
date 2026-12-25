@@ -184,3 +184,13 @@ img {
     --shadow-tile: 0 8px 22px rgba(0, 0, 0, 0.55);
   }
 }
+
+@media (prefers-color-scheme: dark) {
+  .o-anh {
+    border: 1px solid #334155;
+  }
+
+  .site-footer {
+    color: var(--color-muted);
+  }
+}
