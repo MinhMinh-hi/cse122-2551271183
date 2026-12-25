@@ -25,3 +25,4 @@ Mỗi bài tập nằm trong thư mục `exXX/` với cấu trúc chuẩn (`inde
 | `ex01`–`ex11`, `ex18`–`ex19` | HTML5 & CSS3 cơ bản | — |
 | `ex12` | In lịch tờ theo Ngày – Tháng – Năm | [Xem demo](docs/demos/ex12.png) |
 | `ex13` | Đồng hồ số điện tử thời gian thực | [Xem demo](docs/demos/ex13.png) |
+| `ex14` | Trang chuyên đề 6 Kỳ quan thiên nhiên Việt Nam | [Xem demo](docs/demos/ex14.png) |
