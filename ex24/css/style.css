@@ -284,3 +284,14 @@ img {
     --shadow-hot: 0 18px 34px rgba(79, 70, 229, 0.4);
   }
 }
+
+@media (prefers-color-scheme: dark) {
+  .plan-btn {
+    color: #c7d2fe;
+    border-color: var(--color-indigo);
+  }
+
+  .plan-badge {
+    color: #e0e7ff;
+  }
+}
