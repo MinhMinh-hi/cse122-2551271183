@@ -218,3 +218,8 @@ details[open] .accordion-icon {
     scroll-behavior: auto !important;
   }
 }
+
+::selection {
+  background-color: var(--site-danger);
+  color: #ffffff;
+}
