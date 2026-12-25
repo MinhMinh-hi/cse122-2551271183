@@ -242,3 +242,12 @@ img {
     padding: 14px 16px;
   }
 }
+
+.site-header,
+.main-content,
+.clock-frame,
+.clock-greeting,
+.clock-note {
+  max-width: 100%;
+  min-width: 0;
+}
