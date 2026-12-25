@@ -17,7 +17,30 @@
     return;
   }
 
-  var tasks = DEFAULT_TASKS.slice();
+  function loadTasks() {
+    try {
+      var raw = window.localStorage.getItem(STORAGE_KEY);
+      if (raw) {
+        var parsed = JSON.parse(raw);
+        if (Array.isArray(parsed)) {
+          return parsed;
+        }
+      }
+    } catch (e) {
+      // Ignore storage restrictions
+    }
+    return DEFAULT_TASKS.slice();
+  }
+
+  function saveTasks(items) {
+    try {
+      window.localStorage.setItem(STORAGE_KEY, JSON.stringify(items));
+    } catch (e) {
+      // Ignore storage restrictions
+    }
+  }
+
+  var tasks = loadTasks();
 
   function renderTasks() {
     listEl.innerHTML = '';
@@ -60,6 +83,7 @@
       return;
     }
     tasks.push({ id: Date.now(), text: text, done: false });
+    saveTasks(tasks);
     inputEl.value = '';
     renderTasks();
     inputEl.focus();
@@ -73,6 +97,7 @@
     var id = Number(row.dataset.id);
     if (event.target.closest('.nut-xoa')) {
       tasks = tasks.filter(function (t) { return t.id !== id; });
+      saveTasks(tasks);
       renderTasks();
       return;
     }
@@ -80,6 +105,7 @@
       tasks = tasks.map(function (t) {
         return t.id === id ? { id: t.id, text: t.text, done: !t.done } : t;
       });
+      saveTasks(tasks);
       renderTasks();
     }
   });
