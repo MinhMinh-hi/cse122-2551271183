@@ -159,3 +159,9 @@ img {
   color: var(--color-green-dark);
   font-weight: 600;
 }
+
+@media (max-width: 992px) {
+  .luoi-ky-quan {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
