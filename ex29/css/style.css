@@ -192,3 +192,8 @@ html {
     scroll-behavior: auto !important;
   }
 }
+
+::selection {
+  background-color: var(--site-accent);
+  color: #ffffff;
+}
