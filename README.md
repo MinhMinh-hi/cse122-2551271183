@@ -31,3 +31,4 @@ Mỗi bài tập nằm trong thư mục `exXX/` với cấu trúc chuẩn (`inde
 | `ex17` | Kiểm tra dữ liệu biểu mẫu (Form Validation) | [Xem demo](docs/demos/ex17.png) |
 | `ex20` | Phòng thí nghiệm hiệu ứng ảnh CSS3 & SVG Filter | [Xem demo](docs/demos/ex20.png) |
 | `ex21` | Bố cục cổng thông tin 4 vùng với CSS Grid Areas | [Xem demo](docs/demos/ex21.png) |
+| `ex22` | Chuyển đổi giao diện Sáng / Tối với CSS Variables & JS | [Xem demo](docs/demos/ex22.png) |
