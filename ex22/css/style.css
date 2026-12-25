@@ -130,3 +130,51 @@ body.toi .cong-gat {
   outline: 3px solid var(--nhan);
   outline-offset: 3px;
 }
+
+.thanh-dau {
+  border-bottom: 1px solid var(--vien);
+  background-color: var(--the);
+  transition: background-color 0.35s ease, border-color 0.35s ease;
+}
+
+.site-title {
+  font-size: clamp(1.25rem, 2.8vw, 1.6rem);
+}
+
+.theme-card-title {
+  margin: 0 0 8px;
+  font-size: 1.05rem;
+}
+
+.theme-card-text {
+  margin: 0;
+  color: var(--chu);
+}
+
+.theme-card code {
+  padding: 1px 6px;
+  border-radius: 4px;
+  background-color: var(--vien);
+  color: var(--chu);
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 0.9em;
+}
+
+.theme-status {
+  margin: 22px 0 0;
+  color: var(--nhan);
+  font-weight: 600;
+  text-align: center;
+}
+
+.site-footer {
+  padding: 16px 16px 22px;
+  border-top: 1px solid var(--vien);
+  color: var(--chu);
+  font-size: 13px;
+  text-align: center;
+}
+
+.site-footer p {
+  margin: 0;
+}
