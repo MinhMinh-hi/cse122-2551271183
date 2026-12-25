@@ -212,3 +212,7 @@ html {
 #bang-ket-qua .table thead th {
   white-space: nowrap;
 }
+
+#bang-ket-qua .table td {
+  font-variant-numeric: tabular-nums;
+}
