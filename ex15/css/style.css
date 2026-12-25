@@ -92,6 +92,20 @@ img {
   text-align: right;
 }
 
+.phep-tinh {
+  min-height: 22px;
+  color: #86efac;
+  font-size: 15px;
+  word-break: break-all;
+}
+
+.ket-qua {
+  font-size: 34px;
+  font-weight: 700;
+  line-height: 1.15;
+  word-break: break-all;
+}
+
 .ban-phim {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -103,8 +117,14 @@ img {
 }
 
 .nut {
+  min-height: 52px;
+  padding: 8px;
+  border: 0;
   border-radius: var(--radius-key);
   color: var(--color-white);
+  font-family: inherit;
+  font-size: 1.15rem;
+  font-weight: 600;
   cursor: pointer;
   transition: filter 0.15s ease, transform 0.15s ease;
 }
