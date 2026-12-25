@@ -206,3 +206,7 @@ html {
     outline: 2px solid CanvasText;
   }
 }
+
+.card {
+  height: 100%;
+}
