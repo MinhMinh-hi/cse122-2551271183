@@ -236,3 +236,20 @@ img {
 .ads :focus-visible {
   outline-color: var(--color-red);
 }
+
+@media (max-width: 992px) {
+  .page-layout {
+    grid-template-columns: 180px 1fr;
+    grid-template-areas:
+      "banner banner"
+      "menu main"
+      "qc qc"
+      "footer footer";
+  }
+
+  .ads {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
