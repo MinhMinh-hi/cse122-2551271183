@@ -120,3 +120,13 @@ img {
 .site-footer p {
   margin: 0;
 }
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (max-width: 480px) {
+  #bang-ket-qua .card-body {
+    padding: 20px 16px !important;
+  }
+}
