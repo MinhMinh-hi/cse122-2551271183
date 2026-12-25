@@ -195,3 +195,11 @@ img {
     overflow-wrap: anywhere;
   }
 }
+
+.site-header,
+.main-content,
+.may-tinh,
+.man-hinh {
+  max-width: 100%;
+  min-width: 0;
+}
