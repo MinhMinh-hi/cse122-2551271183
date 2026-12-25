@@ -258,3 +258,8 @@ img {
     display: none;
   }
 }
+
+body {
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
