@@ -151,3 +151,79 @@ img {
 .site-footer {
   color: var(--color-muted);
 }
+
+.banner {
+  padding: 14px 20px;
+}
+
+.banner-logo {
+  display: block;
+  flex-shrink: 0;
+}
+
+.banner-title {
+  font-size: clamp(1.15rem, 2.4vw, 1.6rem);
+}
+
+.lesson-title {
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--color-red);
+  font-size: 1.3rem;
+}
+
+.lesson-topics {
+  color: var(--color-ink);
+}
+
+.lesson-topic {
+  margin-bottom: 4px;
+}
+
+.lesson-box {
+  padding: 16px 18px;
+  background-color: #fff7f7;
+}
+
+.lesson-lead {
+  margin: 0 0 12px;
+  color: var(--color-muted);
+}
+
+.lesson-center {
+  margin: 0;
+  color: var(--color-red-deep);
+  font-weight: 700;
+  text-align: center;
+}
+
+.ads {
+  grid-area: qc;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 10px;
+  background-color: #fdf2f2;
+}
+
+.ad-item {
+  display: block;
+}
+
+.ad-item img {
+  display: block;
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+}
+
+.site-footer {
+  padding: 14px 16px;
+  background-color: var(--color-red-deep);
+  color: #FFFFFF;
+  font-size: 13px;
+  text-align: center;
+}
+
+.site-footer p {
+  margin: 0;
+}
