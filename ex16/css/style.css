@@ -254,3 +254,25 @@ img {
 .site-footer p {
   margin: 0;
 }
+
+@media (max-width: 480px) {
+  .site-header {
+    padding: 16px;
+  }
+
+  .main-content {
+    padding: 20px 12px;
+  }
+
+  .thanh-nhap {
+    padding: 12px 14px;
+  }
+
+  .viec {
+    padding: 10px 14px;
+  }
+
+  .chan-trang {
+    padding: 12px 14px;
+  }
+}
