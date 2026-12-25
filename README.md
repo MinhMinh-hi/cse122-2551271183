@@ -36,3 +36,4 @@ Mỗi bài tập nằm trong thư mục `exXX/` với cấu trúc chuẩn (`inde
 | `ex24` | Bảng giá dịch vụ 3 gói chuyên nghiệp (Pricing Table) | [Xem demo](docs/demos/ex24.png) |
 | `ex25` | Trang du lịch với Navbar & Grid | [Xem demo](docs/demos/ex25.png) |
 | `ex26` | Form đăng ký CLB Lập trình Web với Bootstrap | [Xem demo](docs/demos/ex26.png) |
+| `ex27` | Trang sản phẩm du lịch với Card, Modal & Accordion | [Xem demo](docs/demos/ex27.png) |
