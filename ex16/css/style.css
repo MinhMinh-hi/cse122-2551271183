@@ -266,6 +266,16 @@ img {
 
   .thanh-nhap {
     padding: 12px 14px;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .thanh-nhap input {
+    min-width: 0;
+  }
+
+  .nut-them {
+    flex-shrink: 0;
   }
 
   .viec {
