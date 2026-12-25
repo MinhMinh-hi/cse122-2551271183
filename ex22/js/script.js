@@ -18,5 +18,10 @@
       : 'Đây là giao diện ở chế độ SÁNG (đang bật).';
   }
 
+  toggleBtn.addEventListener('click', function () {
+    var nextIsDark = !document.body.classList.contains('toi');
+    applyTheme(nextIsDark);
+  });
+
   applyTheme(document.body.classList.contains('toi'));
 })();
