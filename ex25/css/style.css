@@ -141,3 +141,13 @@ html {
     height: 170px;
   }
 }
+
+@media (max-width: 480px) {
+  .navbar .container {
+    gap: 8px;
+  }
+
+  .hero-banner h1 {
+    font-size: 1.5rem;
+  }
+}
