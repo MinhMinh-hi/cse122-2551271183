@@ -238,3 +238,7 @@ details[open] .accordion-icon {
   margin-top: auto;
   align-self: flex-start;
 }
+
+.accordion-body {
+  line-height: 1.6;
+}
