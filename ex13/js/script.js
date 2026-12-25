@@ -20,6 +20,14 @@
     return 'images/0' + d + '.gif';
   }
 
+  function setDigit(imgEl, digit, label) {
+    var nextSrc = digitSrc(digit);
+    if (imgEl.getAttribute('src') !== nextSrc) {
+      imgEl.setAttribute('src', nextSrc);
+    }
+    imgEl.setAttribute('alt', label + ': ' + digit);
+  }
+
   function getGreeting(hour) {
     if (hour >= 5 && hour < 12) {
       return 'Chào buổi sáng';
@@ -36,12 +44,12 @@
     var m = now.getMinutes();
     var s = now.getSeconds();
 
-    refs.hTens.src = digitSrc(Math.floor(h / 10));
-    refs.hOnes.src = digitSrc(h % 10);
-    refs.mTens.src = digitSrc(Math.floor(m / 10));
-    refs.mOnes.src = digitSrc(m % 10);
-    refs.sTens.src = digitSrc(Math.floor(s / 10));
-    refs.sOnes.src = digitSrc(s % 10);
+    setDigit(refs.hTens, Math.floor(h / 10), 'Chữ số hàng chục giờ');
+    setDigit(refs.hOnes, h % 10, 'Chữ số hàng đơn vị giờ');
+    setDigit(refs.mTens, Math.floor(m / 10), 'Chữ số hàng chục phút');
+    setDigit(refs.mOnes, m % 10, 'Chữ số hàng đơn vị phút');
+    setDigit(refs.sTens, Math.floor(s / 10), 'Chữ số hàng chục giây');
+    setDigit(refs.sOnes, s % 10, 'Chữ số hàng đơn vị giây');
 
     refs.colons.forEach(function (colon) {
       colon.classList.toggle('is-off', s % 2 === 1);
