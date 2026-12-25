@@ -233,3 +233,24 @@ img {
 .viec.done .ten-viec {
   text-decoration: line-through;
 }
+
+.chan-trang {
+  margin: 0;
+  padding: 14px 20px;
+  font-size: 14px;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-purple);
+  outline-offset: 2px;
+}
+
+.site-footer {
+  padding: 8px 16px 22px;
+  text-align: center;
+  font-size: 13px;
+}
+
+.site-footer p {
+  margin: 0;
+}
