@@ -337,3 +337,8 @@ img {
     box-shadow: none;
   }
 }
+
+body {
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
