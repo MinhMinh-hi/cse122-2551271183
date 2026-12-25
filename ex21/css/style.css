@@ -227,3 +227,12 @@ img {
 .site-footer p {
   margin: 0;
 }
+
+:focus-visible {
+  outline: 3px solid var(--color-yellow);
+  outline-offset: 2px;
+}
+
+.ads :focus-visible {
+  outline-color: var(--color-red);
+}
