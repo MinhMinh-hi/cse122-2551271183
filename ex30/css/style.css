@@ -195,3 +195,14 @@ img {
   max-width: 100%;
   min-width: 0;
 }
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --site-bg: #0f172a;
+    --site-card: #1e293b;
+    --site-border: #334155;
+    --site-ink: #f1f5f9;
+    --site-muted: #cbd5e1;
+    --shadow-soft: 0 6px 16px rgba(0, 0, 0, 0.45);
+  }
+}
