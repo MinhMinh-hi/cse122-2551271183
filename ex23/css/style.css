@@ -139,3 +139,12 @@ img {
 .site-footer p {
   margin: 0;
 }
+
+.o-anh:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 3px;
+}
+
+.o-anh:focus-visible .lop-phu {
+  background-image: linear-gradient(to top, rgba(0, 0, 0, 0.92), rgba(0, 0, 0, 0.1));
+}
