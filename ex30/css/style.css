@@ -91,3 +91,35 @@ img {
 .site-footer {
   color: var(--site-muted);
 }
+
+.sidebar .nav-link {
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.sidebar .nav-link:not(.active):hover {
+  background-color: rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+}
+
+#tong-quan .btn-solid,
+#tong-quan .card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.15s ease;
+}
+
+#tong-quan .btn-solid {
+  cursor: pointer;
+}
+
+#tong-quan .btn-solid:hover {
+  filter: brightness(0.95);
+}
+
+#tong-quan .card:hover {
+  transform: translateY(-3px);
+}
+
+.sidebar .nav-link:focus-visible,
+#tong-quan .btn-solid:focus-visible {
+  outline: 3px solid var(--site-primary);
+  outline-offset: 2px;
+}
