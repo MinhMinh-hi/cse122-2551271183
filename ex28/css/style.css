@@ -171,3 +171,15 @@ img {
     --shadow-soft: 0 6px 18px rgba(0, 0, 0, 0.45);
   }
 }
+
+@media (prefers-color-scheme: dark) {
+  .tour-container .nav-link {
+    color: var(--site-muted);
+  }
+
+  .tour-container .nav-link.active {
+    background-color: var(--site-card);
+    color: var(--site-ink);
+    border-color: var(--site-border);
+  }
+}
