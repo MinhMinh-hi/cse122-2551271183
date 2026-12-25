@@ -197,3 +197,9 @@ html {
   background-color: var(--site-accent);
   color: #ffffff;
 }
+
+@media (forced-colors: active) {
+  :focus-visible {
+    outline: 2px solid CanvasText;
+  }
+}
