@@ -111,3 +111,26 @@ img {
   outline: 3px solid var(--site-success);
   outline-offset: 2px;
 }
+
+.site-title {
+  font-size: clamp(1.5rem, 3vw, 1.9rem);
+}
+
+.form-field:has(.radio),
+.form-field:has(.check) {
+  gap: 8px;
+}
+
+.form-field label {
+  cursor: pointer;
+}
+
+.site-footer {
+  padding: 18px 16px 0;
+  font-size: 13px;
+  text-align: center;
+}
+
+.site-footer p {
+  margin: 0;
+}
