@@ -151,3 +151,9 @@ html {
     justify-content: center;
   }
 }
+
+#bang-ket-qua,
+#bang-ket-qua .table-responsive {
+  max-width: 100%;
+  min-width: 0;
+}
