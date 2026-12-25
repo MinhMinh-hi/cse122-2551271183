@@ -181,4 +181,28 @@
     }
     handleAction(btn.dataset.action || '', btn.dataset.value || '');
   });
+
+  document.addEventListener('keydown', function (event) {
+    var k = event.key;
+    if (/^[0-9.%]$/.test(k)) {
+      handleAction('', k);
+    } else if (k === '+') {
+      handleAction('', '+');
+    } else if (k === '-') {
+      handleAction('', '−');
+    } else if (k === '*') {
+      handleAction('', '×');
+    } else if (k === '/') {
+      event.preventDefault();
+      handleAction('', '÷');
+    } else if (k === 'Enter' || k === '=') {
+      event.preventDefault();
+      handleAction('equals', '');
+    } else if (k === 'Escape') {
+      handleAction('clear', '');
+    } else if (k === 'Backspace') {
+      expression = expression.slice(0, -1);
+      updateDisplay(expression, expression ? resultEl.textContent : '0');
+    }
+  });
 })();
