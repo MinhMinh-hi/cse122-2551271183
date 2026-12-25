@@ -131,3 +131,13 @@ html {
 .card:hover .card-img-top {
   transform: scale(1.05);
 }
+
+@media (max-width: 768px) {
+  .hero-banner {
+    padding: 24px 16px !important;
+  }
+
+  .card-img-top {
+    height: 170px;
+  }
+}
