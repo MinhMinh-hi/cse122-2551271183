@@ -195,3 +195,13 @@ img {
     --shadow-card: 0 4px 16px rgba(0, 0, 0, 0.45);
   }
 }
+
+@media (prefers-color-scheme: dark) {
+  .footer-nav a {
+    color: #86efac;
+  }
+
+  .the {
+    border-color: var(--color-border);
+  }
+}
