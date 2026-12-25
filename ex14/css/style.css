@@ -110,3 +110,27 @@ img {
   outline: 3px solid var(--color-green-dark);
   outline-offset: 3px;
 }
+
+.dan-nhap {
+  margin: 0;
+  padding: 14px 24px;
+  font-style: italic;
+}
+
+.the img {
+  display: block;
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-bottom: 3px solid var(--color-green-dark);
+}
+
+.the h2 {
+  margin: 12px 14px 6px;
+  font-size: 1.05rem;
+}
+
+.the p {
+  margin: 0 14px 14px;
+  font-size: 0.92rem;
+}
