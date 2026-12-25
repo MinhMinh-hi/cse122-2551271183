@@ -331,3 +331,7 @@ main,
 #trang-thai-hieu-ung {
   letter-spacing: 0.01em;
 }
+
+.nhom-nut {
+  justify-content: center;
+}
