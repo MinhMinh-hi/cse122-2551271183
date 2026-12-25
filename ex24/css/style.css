@@ -222,3 +222,16 @@ img {
 .site-footer p {
   margin: 0;
 }
+
+@media (max-width: 768px) {
+  .pricing {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    max-width: 420px;
+  }
+
+  .plan.hot,
+  .plan.hot:hover {
+    transform: none;
+  }
+}
