@@ -233,3 +233,8 @@ details[open] .accordion-icon {
 .card {
   height: 100%;
 }
+
+.card-body .btn-solid {
+  margin-top: auto;
+  align-self: flex-start;
+}
