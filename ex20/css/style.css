@@ -252,3 +252,18 @@ img {
     width: 220px;
   }
 }
+
+@media (max-width: 480px) {
+  #anh-mau {
+    width: 180px;
+  }
+
+  .nhom-nut {
+    gap: 8px;
+  }
+
+  .nut-hieu-ung {
+    padding: 8px 12px;
+    font-size: 0.875rem;
+  }
+}
