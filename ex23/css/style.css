@@ -216,3 +216,7 @@ img {
     outline: 2px solid CanvasText;
   }
 }
+
+.o-anh {
+  cursor: pointer;
+}
