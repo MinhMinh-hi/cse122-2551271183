@@ -218,3 +218,10 @@ img {
 .carousel-indicators button {
   cursor: pointer;
 }
+
+@media print {
+  .carousel-control-prev,
+  .carousel-control-next {
+    display: none;
+  }
+}
