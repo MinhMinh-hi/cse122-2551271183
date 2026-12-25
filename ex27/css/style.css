@@ -159,3 +159,14 @@ details[open] .accordion-icon {
 .dialog .btn-solid:active {
   transform: translateY(1px);
 }
+
+@media (max-width: 768px) {
+  .card-img-top {
+    height: 165px;
+  }
+
+  .dialog {
+    width: calc(100% - 24px);
+    max-width: 460px;
+  }
+}
