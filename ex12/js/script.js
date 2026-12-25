@@ -44,6 +44,12 @@
     return d.getFullYear() === year && d.getMonth() === month - 1 && d.getDate() === day;
   }
 
+  function setInputsValidity(isValid) {
+    [dayInput, monthInput, yearInput].forEach(function (inp) {
+      inp.setAttribute('aria-invalid', isValid ? 'false' : 'true');
+    });
+  }
+
   function renderCalendar(day, month, year) {
     var d = new Date(year, month - 1, day);
     d.setFullYear(year);
@@ -59,6 +65,7 @@
     if (dayNode) dayNode.textContent = String(day);
     if (dowNode) dowNode.textContent = dayName;
 
+    setInputsValidity(true);
     greetingEl.textContent = getGreetingByHour(new Date().getHours());
   }
 
@@ -69,6 +76,7 @@
     var year = parseInt(yearInput.value, 10);
 
     if (!isValidDate(day, month, year)) {
+      setInputsValidity(false);
       greetingEl.textContent = 'Ngày tháng năm không hợp lệ! Vui lòng kiểm tra lại.';
       dayInput.focus();
       return;
