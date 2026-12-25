@@ -8,7 +8,8 @@
     mOnes: document.getElementById('minute-ones'),
     sTens: document.getElementById('second-tens'),
     sOnes: document.getElementById('second-ones'),
-    greeting: document.getElementById('loi-chao')
+    greeting: document.getElementById('loi-chao'),
+    colons: document.querySelectorAll('.clock-colon')
   };
 
   if (!refs.hTens || !refs.hOnes || !refs.mTens || !refs.mOnes || !refs.sTens || !refs.sOnes) {
@@ -42,10 +43,15 @@
     refs.sTens.src = digitSrc(Math.floor(s / 10));
     refs.sOnes.src = digitSrc(s % 10);
 
+    refs.colons.forEach(function (colon) {
+      colon.classList.toggle('is-off', s % 2 === 1);
+    });
+
     if (refs.greeting) {
       refs.greeting.textContent = getGreeting(h);
     }
   }
 
   updateClock();
+  window.setInterval(updateClock, 1000);
 })();
