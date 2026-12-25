@@ -337,3 +337,8 @@ img {
     outline: 2px solid CanvasText;
   }
 }
+
+body {
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
