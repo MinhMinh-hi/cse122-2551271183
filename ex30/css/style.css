@@ -206,3 +206,15 @@ img {
     --shadow-soft: 0 6px 16px rgba(0, 0, 0, 0.45);
   }
 }
+
+@media (prefers-color-scheme: dark) {
+  .progress {
+    background-color: #334155;
+  }
+
+  #tong-quan .card {
+    background-color: var(--site-card);
+    border-color: var(--site-border);
+    color: var(--site-ink);
+  }
+}
