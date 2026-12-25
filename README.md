@@ -34,3 +34,4 @@ Mỗi bài tập nằm trong thư mục `exXX/` với cấu trúc chuẩn (`inde
 | `ex22` | Chuyển đổi giao diện Sáng / Tối với CSS Variables & JS | [Xem demo](docs/demos/ex22.png) |
 | `ex23` | Thư viện ảnh nghệ thuật với hiệu ứng Hover Zoom | [Xem demo](docs/demos/ex23.png) |
 | `ex24` | Bảng giá dịch vụ 3 gói chuyên nghiệp (Pricing Table) | [Xem demo](docs/demos/ex24.png) |
+| `ex25` | Trang du lịch với Navbar & Grid | [Xem demo](docs/demos/ex25.png) |
