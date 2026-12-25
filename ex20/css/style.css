@@ -98,6 +98,17 @@ img {
 
 .nut-hieu-ung {
   border-radius: var(--radius-btn);
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease, transform 0.15s ease;
+}
+
+.nut-hieu-ung:hover {
+  transform: translateY(-2px);
+}
+
+.nut-hieu-ung:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 2px;
 }
 
 .nut-hieu-ung.is-active {
