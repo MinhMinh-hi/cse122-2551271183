@@ -118,3 +118,30 @@ img {
   outline: 3px solid var(--site-danger);
   outline-offset: 2px;
 }
+
+.site-title {
+  font-size: clamp(1.45rem, 3vw, 1.9rem);
+}
+
+.card-body {
+  display: flex;
+  flex-direction: column;
+}
+
+.accordion-icon {
+  transition: transform 0.2s ease;
+}
+
+details[open] .accordion-icon {
+  transform: rotate(180deg);
+}
+
+.site-footer {
+  padding: 18px 16px 0;
+  font-size: 13px;
+  text-align: center;
+}
+
+.site-footer p {
+  margin: 0;
+}
