@@ -229,3 +229,9 @@ img {
 .gallery {
   align-items: stretch;
 }
+
+@media print {
+  .o-anh {
+    break-inside: avoid;
+  }
+}
